@@ -1,8 +1,11 @@
 import Head from 'next/head'
-import '@fortawesome/fontawesome-svg-core/styles.css'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faTwitter, faGithub } from '@fortawesome/free-brands-svg-icons'
-import Header from './header'
+import SiteLayout from './siteLayout'
+import {
+  cardClass,
+  pageContainerClass,
+  pageTitleClass,
+  tagClass,
+} from './pageLayout'
 import AppSection from './appSection'
 import ContactForm from './contactForm'
 import Reveal from './reveal'
@@ -14,11 +17,11 @@ import type { Lang, TechCategory } from '../content/profile'
 import type { JSX, ReactNode } from 'react'
 
 const Tags = ({ tech }: { tech: TechCategory[] }) => (
-  <div className="mt-2 flex flex-wrap gap-x-3 gap-y-1">
+  <div className="mt-2 flex flex-wrap gap-1.5">
     {tech
       .flatMap((category) => category.items)
       .map((item) => (
-        <span key={item} className="text-xs text-muted">
+        <span key={item} className={tagClass}>
           {item}
         </span>
       ))}
@@ -78,9 +81,7 @@ const AboutHeading = ({ children }: { children: string }) => (
 )
 
 const Card = ({ children }: { children: ReactNode }) => (
-  <div className="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8">
-    {children}
-  </div>
+  <div className={`${cardClass} p-6 sm:p-8`}>{children}</div>
 )
 
 const ExternalLink = ({ href, label }: { href: string; label: string }) => (
@@ -191,7 +192,7 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
   ]
 
   return (
-    <div className="min-h-screen bg-white text-ink">
+    <SiteLayout lang={lang} path="" sections={sections}>
       <Head>
         <title>{title}</title>
         <meta name="description" content={profile.description} />
@@ -218,19 +219,16 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
         <meta name="twitter:image" content={ogImageUrl} />
       </Head>
 
-      <Header
-        lang={lang}
-        sections={sections}
-        ctaHref="#contact"
-        ctaLabel={l.nav.contact}
-      />
-
       {/* Hero */}
       <section className="bg-white">
-        <div className="container mx-auto px-6 pt-36 pb-20 text-center sm:pt-44 sm:pb-28">
+        <div
+          className={`${pageContainerClass} pt-14 pb-20 text-center sm:pt-20 sm:pb-28`}
+        >
           <Reveal>
             <p className="text-sm text-muted">{profile.name}</p>
-            <h1 className="wrap-jp mx-auto mt-6 max-w-4xl text-[2.75rem] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl lg:text-7xl">
+            <h1
+              className={`${pageTitleClass} mx-auto mt-6 max-w-4xl lg:text-7xl`}
+            >
               {l.hero.headline}
             </h1>
             <p className="mt-6 text-lg font-medium tracking-tight text-muted sm:text-2xl">
@@ -275,9 +273,9 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
       </section>
 
       {/* 個人開発: 1セクション1アプリ */}
-      <div id="apps" className="scroll-mt-20">
+      <div id="apps">
         <section className="bg-white">
-          <div className="container mx-auto px-6 pt-10 pb-4 sm:pt-16">
+          <div className={`${pageContainerClass} pt-10 pb-4 sm:pt-16`}>
             <Reveal>
               <SectionHeading
                 eyebrow={l.apps.eyebrow}
@@ -294,8 +292,8 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
       </div>
 
       {/* About */}
-      <section id="about" className="scroll-mt-20 bg-white">
-        <div className="container mx-auto px-6 py-24 sm:py-32">
+      <section id="about" className="bg-white">
+        <div className={`${pageContainerClass} py-24 sm:py-32`}>
           <Reveal>
             <SectionHeading
               eyebrow={l.about.eyebrow}
@@ -411,8 +409,8 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
       </section>
 
       {/* Contact */}
-      <section id="contact" className="scroll-mt-20 bg-surface">
-        <div className="container mx-auto px-6 py-24 sm:py-32">
+      <section id="contact" className="bg-surface">
+        <div className={`${pageContainerClass} py-24 sm:py-32`}>
           <Reveal>
             <SectionHeading
               eyebrow={l.contact.eyebrow}
@@ -431,7 +429,7 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
 
       {/* 職歴・登壇・コミュニティ */}
       <section className="bg-white">
-        <div className="container mx-auto px-6 py-24 sm:py-32">
+        <div className={`${pageContainerClass} py-24 sm:py-32`}>
           <Reveal>
             <SectionHeading
               eyebrow={l.more.eyebrow}
@@ -620,62 +618,7 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
           </div>
         </div>
       </section>
-
-      <footer className="border-t border-hairline/70 bg-surface">
-        <div className="container mx-auto flex flex-col items-center gap-6 px-6 py-14 text-center">
-          <div>
-            <p className="text-sm font-semibold tracking-[0.18em] text-ink">
-              {profile.name.toUpperCase()}
-            </p>
-            <p className="mt-1.5 text-sm text-muted">{profile.role}</p>
-          </div>
-          <p className="text-sm text-muted">{l.footerNote}</p>
-          <nav className="flex flex-wrap justify-center gap-x-7 gap-y-2 text-sm text-muted">
-            <a
-              href={lang === 'en' ? '/en' : '/'}
-              className="transition-colors hover:text-ink"
-            >
-              {l.nav.home}
-            </a>
-            <a
-              href={lang === 'en' ? '/en/personal' : '/personal'}
-              className="transition-colors hover:text-ink"
-            >
-              {l.nav.personal}
-            </a>
-            <a
-              href={lang === 'en' ? '/en/articles' : '/articles'}
-              className="transition-colors hover:text-ink"
-            >
-              {l.nav.articles}
-            </a>
-            <a href="#contact" className="transition-colors hover:text-ink">
-              {l.nav.contact}
-            </a>
-          </nav>
-          <div className="flex gap-6">
-            <a
-              href={profile.twitterUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="X / Twitter"
-              className="text-muted transition-colors hover:text-ink"
-            >
-              <FontAwesomeIcon icon={faTwitter} />
-            </a>
-            <a
-              href={profile.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub"
-              className="text-muted transition-colors hover:text-ink"
-            >
-              <FontAwesomeIcon icon={faGithub} />
-            </a>
-          </div>
-        </div>
-      </footer>
-    </div>
+    </SiteLayout>
   )
 }
 

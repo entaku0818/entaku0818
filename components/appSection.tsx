@@ -5,6 +5,7 @@ import useReveal from '../hocks/useReveal'
 import labels from '../content/labels'
 import type { Lang, PersonalApp } from '../content/profile'
 import type { JSX } from 'react'
+import { pageContainerClass, tagClass } from './pageLayout'
 
 /** モックの実寸より少し大きい元画像を用意してあるので、表示幅だけ伝える */
 const SIZES = '(min-width: 1024px) 300px, (min-width: 640px) 260px, 220px'
@@ -37,7 +38,7 @@ export const AppSection = ({
       data-app={app.name}
       className={index % 2 === 1 ? 'bg-surface' : 'bg-white'}
     >
-      <div className="container mx-auto px-6 py-20 sm:py-28 lg:py-36">
+      <div className={`${pageContainerClass} py-20 sm:py-28 lg:py-36`}>
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20">
           <Rise
             visible={visible}
@@ -100,9 +101,9 @@ export const AppSection = ({
               </ul>
             )}
 
-            <div className="mt-8 flex flex-wrap gap-x-4 gap-y-1.5">
+            <div className="mt-8 flex flex-wrap gap-1.5">
               {app.tech.map((item) => (
-                <span key={item} className="text-xs text-muted">
+                <span key={item} className={tagClass}>
                   {item}
                 </span>
               ))}

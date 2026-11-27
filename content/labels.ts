@@ -32,11 +32,15 @@ export type Labels = {
   personalTitle: string
   articlesTitle: string
   articlesCount: (count: number) => string
+  readArticle: string
   /** 記事本文が日本語であることの注記。日本語ページでは表示しない */
   articlesNote?: string
   /** 言語切り替えリンクの表示名。リンク先は Header が現在のパスから組み立てる */
   switchLangLabel: string
   nav: {
+    primaryLabel: string
+    sectionsLabel: string
+    footerLabel: string
     apps: string
     about: string
     contact: string
@@ -124,8 +128,12 @@ export const labels: Record<Lang, Labels> = {
     personalTitle: 'Personal',
     articlesTitle: 'Articles',
     articlesCount: (count) => `${count}件`,
+    readArticle: '記事を読む',
     switchLangLabel: 'English',
     nav: {
+      primaryLabel: 'メインナビゲーション',
+      sectionsLabel: 'ホーム内のセクション',
+      footerLabel: 'フッターナビゲーション',
       apps: '個人開発',
       about: 'できること',
       contact: 'ご相談',
@@ -224,10 +232,15 @@ export const labels: Record<Lang, Labels> = {
     personalEyebrow: 'About Me',
     personalTitle: 'Personal',
     articlesTitle: 'Articles',
-    articlesCount: (count) => `${count} articles`,
+    articlesCount: (count) =>
+      `${count} ${count === 1 ? 'article' : 'articles'}`,
+    readArticle: 'Read Article',
     articlesNote: 'The posts themselves are written in Japanese.',
     switchLangLabel: '日本語',
     nav: {
+      primaryLabel: 'Main navigation',
+      sectionsLabel: 'Home sections',
+      footerLabel: 'Footer navigation',
       apps: 'Apps',
       about: 'About',
       contact: 'Contact',

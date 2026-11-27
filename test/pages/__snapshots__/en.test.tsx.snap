@@ -2,106 +2,101 @@
 
 exports[`Home page in English matches snapshot 1`] = `
 <DocumentFragment>
-  <div
-    class="min-h-screen bg-white text-ink"
+  <header
+    class="site-header fixed inset-x-0 top-0 z-50 border-b border-hairline/70 bg-white/95 backdrop-blur-xl"
   >
-    <header
-      class="fixed top-0 z-50 w-full transition-all duration-300 border-b border-transparent bg-white/70 py-4 backdrop-blur-xl"
+    <div
+      class="mx-auto w-full max-w-6xl px-4 sm:px-6 md:flex md:items-center md:justify-between md:gap-6"
     >
       <div
-        class="container mx-auto flex items-center gap-4 px-6"
+        class="flex h-(--header-row-height) items-center justify-between gap-6"
       >
         <a
-          class="text-base font-semibold tracking-[0.18em] text-ink transition-colors hover:text-accent"
+          class="inline-flex min-h-10 items-center text-base font-semibold tracking-[0.18em] text-ink transition-colors hover:text-accent"
           href="/en"
         >
           ENTAKU
         </a>
+        <a
+          class="inline-flex min-h-10 items-center px-2 text-sm font-medium whitespace-nowrap text-accent hover:underline"
+          href="/"
+          hreflang="ja"
+          lang="ja"
+        >
+          日本語
+        </a>
+      </div>
+      <div
+        class="flex h-(--header-subnav-height) items-center justify-between gap-2 md:h-(--header-row-height) md:gap-6"
+      >
         <nav
-          class="ml-auto hidden items-center gap-7 md:flex"
+          aria-label="Main navigation"
+          class="flex h-full items-stretch gap-1 sm:gap-3"
         >
           <a
-            class="relative text-sm transition-colors text-muted hover:text-ink"
-            href="#apps"
+            aria-current="page"
+            class="inline-flex items-center border-b-2 border-transparent px-2 text-sm font-medium whitespace-nowrap text-ink/70 transition-colors hover:text-ink aria-[current=page]:border-accent aria-[current=page]:text-ink sm:px-3"
+            href="/en"
           >
-            Apps
-            <span
-              aria-hidden="true"
-              class="absolute -bottom-2 left-0 h-px bg-ink transition-all duration-300 w-0"
-            />
+            Home
           </a>
           <a
-            class="relative text-sm transition-colors text-muted hover:text-ink"
-            href="#about"
-          >
-            About
-            <span
-              aria-hidden="true"
-              class="absolute -bottom-2 left-0 h-px bg-ink transition-all duration-300 w-0"
-            />
-          </a>
-          <a
-            class="relative text-sm transition-colors text-muted hover:text-ink"
-            href="#contact"
-          >
-            Contact
-            <span
-              aria-hidden="true"
-              class="absolute -bottom-2 left-0 h-px bg-ink transition-all duration-300 w-0"
-            />
-          </a>
-          <span
-            aria-hidden="true"
-            class="h-3.5 w-px bg-hairline"
-          />
-          <a
-            class="text-sm text-muted hover:text-ink transition-colors"
+            class="inline-flex items-center border-b-2 border-transparent px-2 text-sm font-medium whitespace-nowrap text-ink/70 transition-colors hover:text-ink aria-[current=page]:border-accent aria-[current=page]:text-ink sm:px-3"
             href="/en/personal"
           >
             Personal
           </a>
           <a
-            class="text-sm text-muted hover:text-ink transition-colors"
+            class="inline-flex items-center border-b-2 border-transparent px-2 text-sm font-medium whitespace-nowrap text-ink/70 transition-colors hover:text-ink aria-[current=page]:border-accent aria-[current=page]:text-ink sm:px-3"
             href="/en/articles"
           >
             Articles
           </a>
-          <a
-            class="text-sm text-accent transition-colors hover:text-accent-hover"
-            href="/"
-          >
-            日本語
-          </a>
         </nav>
-        <div
-          class="ml-auto flex items-center gap-3 md:ml-0 md:hidden"
-        >
-          <a
-            class="text-xs text-accent transition-colors hover:text-accent-hover"
-            href="/"
-          >
-            日本語
-          </a>
-          <a
-            class="rounded-full bg-accent px-4 py-1.5 text-xs font-medium text-white transition-colors hover:bg-accent-hover"
-            href="#contact"
-          >
-            Contact
-          </a>
-        </div>
         <a
-          class="hidden rounded-full bg-accent px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-accent-hover md:inline-block"
+          class="inline-flex min-h-9 shrink-0 items-center rounded-full bg-accent px-3 text-xs font-medium whitespace-nowrap text-white transition-colors hover:bg-accent-hover md:px-5 md:text-sm"
           href="#contact"
         >
           Contact
         </a>
       </div>
-    </header>
+    </div>
+    <div
+      class="hidden h-(--header-subnav-height) border-t border-hairline/50 md:block"
+    >
+      <nav
+        aria-label="Home sections"
+        class="mx-auto w-full max-w-6xl px-4 sm:px-6 flex h-full items-stretch justify-end gap-5"
+      >
+        <a
+          class="inline-flex items-center border-b border-transparent px-1 text-sm whitespace-nowrap text-ink/70 transition-colors hover:text-ink aria-[current=location]:border-ink aria-[current=location]:text-ink"
+          href="#apps"
+        >
+          Apps
+        </a>
+        <a
+          class="inline-flex items-center border-b border-transparent px-1 text-sm whitespace-nowrap text-ink/70 transition-colors hover:text-ink aria-[current=location]:border-ink aria-[current=location]:text-ink"
+          href="#about"
+        >
+          About
+        </a>
+        <a
+          class="inline-flex items-center border-b border-transparent px-1 text-sm whitespace-nowrap text-ink/70 transition-colors hover:text-ink aria-[current=location]:border-ink aria-[current=location]:text-ink"
+          href="#contact"
+        >
+          Contact
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main
+    class="site-main min-w-0 flex-1 bg-white text-ink site-main--with-sections"
+  >
     <section
       class="bg-white"
     >
       <div
-        class="container mx-auto px-6 pt-36 pb-20 text-center sm:pt-44 sm:pb-28"
+        class="mx-auto w-full max-w-6xl px-4 sm:px-6 pt-14 pb-20 text-center sm:pt-20 sm:pb-28"
       >
         <div>
           <div
@@ -113,7 +108,7 @@ exports[`Home page in English matches snapshot 1`] = `
               entaku
             </p>
             <h1
-              class="wrap-jp mx-auto mt-6 max-w-4xl text-[2.75rem] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl lg:text-7xl"
+              class="wrap-jp text-[2.75rem] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl mx-auto mt-6 max-w-4xl lg:text-7xl"
             >
               I build apps.
             </h1>
@@ -225,14 +220,13 @@ exports[`Home page in English matches snapshot 1`] = `
       </div>
     </section>
     <div
-      class="scroll-mt-20"
       id="apps"
     >
       <section
         class="bg-white"
       >
         <div
-          class="container mx-auto px-6 pt-10 pb-4 sm:pt-16"
+          class="mx-auto w-full max-w-6xl px-4 sm:px-6 pt-10 pb-4 sm:pt-16"
         >
           <div>
             <div
@@ -266,7 +260,7 @@ exports[`Home page in English matches snapshot 1`] = `
         data-app="Simple Voice Recorder"
       >
         <div
-          class="container mx-auto px-6 py-20 sm:py-28 lg:py-36"
+          class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-20 sm:py-28 lg:py-36"
         >
           <div
             class="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20"
@@ -363,45 +357,45 @@ exports[`Home page in English matches snapshot 1`] = `
                 </li>
               </ul>
               <div
-                class="mt-8 flex flex-wrap gap-x-4 gap-y-1.5"
+                class="mt-8 flex flex-wrap gap-1.5"
               >
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   Swift
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   SwiftUI
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   AVFoundation
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   CloudKit
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   Kotlin
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   Android Jetpack
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   Room
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   WorkManager
                 </span>
@@ -447,7 +441,7 @@ exports[`Home page in English matches snapshot 1`] = `
         data-app="ClipKit — Clipboard Manager"
       >
         <div
-          class="container mx-auto px-6 py-20 sm:py-28 lg:py-36"
+          class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-20 sm:py-28 lg:py-36"
         >
           <div
             class="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20"
@@ -554,45 +548,45 @@ exports[`Home page in English matches snapshot 1`] = `
                 </li>
               </ul>
               <div
-                class="mt-8 flex flex-wrap gap-x-4 gap-y-1.5"
+                class="mt-8 flex flex-wrap gap-1.5"
               >
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   Swift
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   SwiftUI
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   TCA
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   AVKit (PiP)
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   CloudKit
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   WidgetKit
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   Keyboard Extension
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   RevenueCat
                 </span>
@@ -624,7 +618,7 @@ exports[`Home page in English matches snapshot 1`] = `
         data-app="Voice Narrator"
       >
         <div
-          class="container mx-auto px-6 py-20 sm:py-28 lg:py-36"
+          class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-20 sm:py-28 lg:py-36"
         >
           <div
             class="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20"
@@ -722,30 +716,30 @@ exports[`Home page in English matches snapshot 1`] = `
                 </li>
               </ul>
               <div
-                class="mt-8 flex flex-wrap gap-x-4 gap-y-1.5"
+                class="mt-8 flex flex-wrap gap-1.5"
               >
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   Swift
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   SwiftUI
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   AVFoundation
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   Speech
                 </span>
                 <span
-                  class="text-xs text-muted"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                 >
                   Core Audio
                 </span>
@@ -774,11 +768,11 @@ exports[`Home page in English matches snapshot 1`] = `
       </section>
     </div>
     <section
-      class="scroll-mt-20 bg-white"
+      class="bg-white"
       id="about"
     >
       <div
-        class="container mx-auto px-6 py-24 sm:py-32"
+        class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-24 sm:py-32"
       >
         <div>
           <div
@@ -1465,11 +1459,11 @@ exports[`Home page in English matches snapshot 1`] = `
       </div>
     </section>
     <section
-      class="scroll-mt-20 bg-surface"
+      class="bg-surface"
       id="contact"
     >
       <div
-        class="container mx-auto px-6 py-24 sm:py-32"
+        class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-24 sm:py-32"
       >
         <div>
           <div
@@ -1661,7 +1655,7 @@ exports[`Home page in English matches snapshot 1`] = `
       class="bg-white"
     >
       <div
-        class="container mx-auto px-6 py-24 sm:py-32"
+        class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-24 sm:py-32"
       >
         <div>
           <div
@@ -1716,7 +1710,7 @@ exports[`Home page in English matches snapshot 1`] = `
                     class="space-y-5"
                   >
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="mb-6 flex flex-wrap items-start justify-between gap-3"
@@ -1910,45 +1904,45 @@ exports[`Home page in English matches snapshot 1`] = `
                             Tech stack
                           </h4>
                           <div
-                            class="mt-2 flex flex-wrap gap-x-3 gap-y-1"
+                            class="mt-2 flex flex-wrap gap-1.5"
                           >
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Swift
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               SwiftUI
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               UIKit
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Combine
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               TCA
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               AVFoundation
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               AVPlayer
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Xcode Cloud
                             </span>
@@ -1957,7 +1951,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="mb-6 flex flex-wrap items-start justify-between gap-3"
@@ -2290,75 +2284,75 @@ exports[`Home page in English matches snapshot 1`] = `
                             Tech stack
                           </h4>
                           <div
-                            class="mt-2 flex flex-wrap gap-x-3 gap-y-1"
+                            class="mt-2 flex flex-wrap gap-1.5"
                           >
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Swift
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Kotlin
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Go
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               SwiftUI
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               UIKit
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               RxSwift
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Jetpack Compose
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               AVFoundation
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Agora SDK
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               ExoPlayer
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Multi-module
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               MVVM
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               XCTest
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               GitHub Actions
                             </span>
@@ -2367,7 +2361,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="mb-6 flex flex-wrap items-start justify-between gap-3"
@@ -2672,25 +2666,25 @@ exports[`Home page in English matches snapshot 1`] = `
                             Tech stack
                           </h4>
                           <div
-                            class="mt-2 flex flex-wrap gap-x-3 gap-y-1"
+                            class="mt-2 flex flex-wrap gap-1.5"
                           >
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Swift
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Kotlin
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Nuxt.js
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Rails
                             </span>
@@ -2699,7 +2693,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="mb-6 flex flex-wrap items-start justify-between gap-3"
@@ -2790,20 +2784,20 @@ exports[`Home page in English matches snapshot 1`] = `
                             Tech stack
                           </h4>
                           <div
-                            class="mt-2 flex flex-wrap gap-x-3 gap-y-1"
+                            class="mt-2 flex flex-wrap gap-1.5"
                           >
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Swift
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Kotlin
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Laravel
                             </span>
@@ -2812,7 +2806,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="mb-6 flex flex-wrap items-start justify-between gap-3"
@@ -2916,25 +2910,25 @@ exports[`Home page in English matches snapshot 1`] = `
                             Tech stack
                           </h4>
                           <div
-                            class="mt-2 flex flex-wrap gap-x-3 gap-y-1"
+                            class="mt-2 flex flex-wrap gap-1.5"
                           >
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Java (Spring)
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               PHP (Laravel)
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               MySQL
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Network design & operations
                             </span>
@@ -2972,7 +2966,7 @@ exports[`Home page in English matches snapshot 1`] = `
                     class="space-y-5"
                   >
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="mb-4 flex flex-wrap items-start justify-between gap-3"
@@ -3107,50 +3101,50 @@ exports[`Home page in English matches snapshot 1`] = `
                             Tech stack
                           </h4>
                           <div
-                            class="mt-2 flex flex-wrap gap-x-3 gap-y-1"
+                            class="mt-2 flex flex-wrap gap-1.5"
                           >
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               React Native
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Expo
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               TypeScript
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Go
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Next.js
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Firebase
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               BigQuery
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Auth0
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               EAS
                             </span>
@@ -3159,7 +3153,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="mb-4 flex flex-wrap items-start justify-between gap-3"
@@ -3250,30 +3244,30 @@ exports[`Home page in English matches snapshot 1`] = `
                             Tech stack
                           </h4>
                           <div
-                            class="mt-2 flex flex-wrap gap-x-3 gap-y-1"
+                            class="mt-2 flex flex-wrap gap-1.5"
                           >
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               SwiftUI
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               UIKit
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               MapKit
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               CoreLocation
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Core Animation
                             </span>
@@ -3282,7 +3276,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="mb-4 flex flex-wrap items-start justify-between gap-3"
@@ -3365,7 +3359,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="mb-4 flex flex-wrap items-start justify-between gap-3"
@@ -3456,20 +3450,20 @@ exports[`Home page in English matches snapshot 1`] = `
                             Tech stack
                           </h4>
                           <div
-                            class="mt-2 flex flex-wrap gap-x-3 gap-y-1"
+                            class="mt-2 flex flex-wrap gap-1.5"
                           >
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Kotlin
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Camera2 API
                             </span>
                             <span
-                              class="text-xs text-muted"
+                              class="inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70"
                             >
                               Image processing
                             </span>
@@ -3507,7 +3501,7 @@ exports[`Home page in English matches snapshot 1`] = `
                     class="grid grid-cols-1 gap-5 md:grid-cols-2"
                   >
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <p
                         class="mb-2 text-xs font-semibold tracking-[0.15em] text-muted uppercase"
@@ -3533,7 +3527,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <p
                         class="mb-2 text-xs font-semibold tracking-[0.15em] text-muted uppercase"
@@ -3559,7 +3553,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <p
                         class="mb-2 text-xs font-semibold tracking-[0.15em] text-muted uppercase"
@@ -3585,7 +3579,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <p
                         class="mb-2 text-xs font-semibold tracking-[0.15em] text-muted uppercase"
@@ -3619,7 +3613,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <p
                         class="mb-2 text-xs font-semibold tracking-[0.15em] text-muted uppercase"
@@ -3653,7 +3647,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </div>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <p
                         class="mb-2 text-xs font-semibold tracking-[0.15em] text-muted uppercase"
@@ -3716,7 +3710,7 @@ exports[`Home page in English matches snapshot 1`] = `
                     class="space-y-5"
                   >
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="flex flex-wrap items-start justify-between gap-3"
@@ -3742,7 +3736,7 @@ exports[`Home page in English matches snapshot 1`] = `
                       </p>
                     </div>
                     <div
-                      class="rounded-2xl border border-hairline/60 bg-white p-6 sm:p-8"
+                      class="rounded-2xl border border-hairline/70 bg-white p-6 sm:p-8"
                     >
                       <div
                         class="flex flex-wrap items-start justify-between gap-3"
@@ -3775,105 +3769,105 @@ exports[`Home page in English matches snapshot 1`] = `
         </div>
       </div>
     </section>
-    <footer
-      class="border-t border-hairline/70 bg-surface"
+  </main>
+  <footer
+    class="site-footer border-t border-hairline/70 bg-surface"
+  >
+    <div
+      class="mx-auto w-full max-w-6xl px-4 sm:px-6 flex flex-col items-center gap-6 py-14 text-center text-sm text-ink/70"
     >
-      <div
-        class="container mx-auto flex flex-col items-center gap-6 px-6 py-14 text-center"
-      >
-        <div>
-          <p
-            class="text-sm font-semibold tracking-[0.18em] text-ink"
-          >
-            ENTAKU
-          </p>
-          <p
-            class="mt-1.5 text-sm text-muted"
-          >
-            Senior iOS Engineer — Video Streaming & Ad Tech
-          </p>
-        </div>
+      <div>
         <p
-          class="text-sm text-muted"
+          class="font-semibold tracking-[0.18em] text-ink"
         >
-          Always happy to talk about a mobile app.
+          ENTAKU
         </p>
-        <nav
-          class="flex flex-wrap justify-center gap-x-7 gap-y-2 text-sm text-muted"
+        <p
+          class="mt-1.5"
         >
-          <a
-            class="transition-colors hover:text-ink"
-            href="/en"
-          >
-            Home
-          </a>
-          <a
-            class="transition-colors hover:text-ink"
-            href="/en/personal"
-          >
-            Personal
-          </a>
-          <a
-            class="transition-colors hover:text-ink"
-            href="/en/articles"
-          >
-            Articles
-          </a>
-          <a
-            class="transition-colors hover:text-ink"
-            href="#contact"
-          >
-            Contact
-          </a>
-        </nav>
-        <div
-          class="flex gap-6"
-        >
-          <a
-            aria-label="X / Twitter"
-            class="text-muted transition-colors hover:text-ink"
-            href="https://twitter.com/entaku_0818"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <svg
-              aria-hidden="true"
-              class="svg-inline--fa fa-twitter"
-              data-icon="twitter"
-              data-prefix="fab"
-              role="img"
-              viewBox="0 0 512 512"
-            >
-              <path
-                d="M459.4 151.7c.3 4.5 .3 9.1 .3 13.6 0 138.7-105.6 298.6-298.6 298.6-59.5 0-114.7-17.2-161.1-47.1 8.4 1 16.6 1.3 25.3 1.3 49.1 0 94.2-16.6 130.3-44.8-46.1-1-84.8-31.2-98.1-72.8 6.5 1 13 1.6 19.8 1.6 9.4 0 18.8-1.3 27.6-3.6-48.1-9.7-84.1-52-84.1-103l0-1.3c14 7.8 30.2 12.7 47.4 13.3-28.3-18.8-46.8-51-46.8-87.4 0-19.5 5.2-37.4 14.3-53 51.7 63.7 129.3 105.3 216.4 109.8-1.6-7.8-2.6-15.9-2.6-24 0-57.8 46.8-104.9 104.9-104.9 30.2 0 57.5 12.7 76.7 33.1 23.7-4.5 46.5-13.3 66.6-25.3-7.8 24.4-24.4 44.8-46.1 57.8 21.1-2.3 41.6-8.1 60.4-16.2-14.3 20.8-32.2 39.3-52.6 54.3z"
-                fill="currentColor"
-              />
-            </svg>
-          </a>
-          <a
-            aria-label="GitHub"
-            class="text-muted transition-colors hover:text-ink"
-            href="https://github.com/entaku0818"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <svg
-              aria-hidden="true"
-              class="svg-inline--fa fa-github"
-              data-icon="github"
-              data-prefix="fab"
-              role="img"
-              viewBox="0 0 512 512"
-            >
-              <path
-                d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"
-                fill="currentColor"
-              />
-            </svg>
-          </a>
-        </div>
+          Senior iOS Engineer — Video Streaming & Ad Tech
+        </p>
       </div>
-    </footer>
-  </div>
+      <p>
+        Always happy to talk about a mobile app.
+      </p>
+      <nav
+        aria-label="Footer navigation"
+        class="flex flex-wrap justify-center gap-x-7 gap-y-2"
+      >
+        <a
+          aria-current="page"
+          class="transition-colors hover:text-ink hover:underline aria-[current=page]:font-semibold aria-[current=page]:text-ink"
+          href="/en"
+        >
+          Home
+        </a>
+        <a
+          class="transition-colors hover:text-ink hover:underline aria-[current=page]:font-semibold aria-[current=page]:text-ink"
+          href="/en/personal"
+        >
+          Personal
+        </a>
+        <a
+          class="transition-colors hover:text-ink hover:underline aria-[current=page]:font-semibold aria-[current=page]:text-ink"
+          href="/en/articles"
+        >
+          Articles
+        </a>
+        <a
+          class="transition-colors hover:text-ink hover:underline"
+          href="#contact"
+        >
+          Contact
+        </a>
+      </nav>
+      <div
+        class="flex gap-4"
+      >
+        <a
+          aria-label="X / Twitter"
+          class="inline-flex size-9 items-center justify-center rounded-full transition-colors hover:bg-white hover:text-ink"
+          href="https://twitter.com/entaku_0818"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <svg
+            aria-hidden="true"
+            class="svg-inline--fa fa-twitter"
+            data-icon="twitter"
+            data-prefix="fab"
+            role="img"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M459.4 151.7c.3 4.5 .3 9.1 .3 13.6 0 138.7-105.6 298.6-298.6 298.6-59.5 0-114.7-17.2-161.1-47.1 8.4 1 16.6 1.3 25.3 1.3 49.1 0 94.2-16.6 130.3-44.8-46.1-1-84.8-31.2-98.1-72.8 6.5 1 13 1.6 19.8 1.6 9.4 0 18.8-1.3 27.6-3.6-48.1-9.7-84.1-52-84.1-103l0-1.3c14 7.8 30.2 12.7 47.4 13.3-28.3-18.8-46.8-51-46.8-87.4 0-19.5 5.2-37.4 14.3-53 51.7 63.7 129.3 105.3 216.4 109.8-1.6-7.8-2.6-15.9-2.6-24 0-57.8 46.8-104.9 104.9-104.9 30.2 0 57.5 12.7 76.7 33.1 23.7-4.5 46.5-13.3 66.6-25.3-7.8 24.4-24.4 44.8-46.1 57.8 21.1-2.3 41.6-8.1 60.4-16.2-14.3 20.8-32.2 39.3-52.6 54.3z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+        <a
+          aria-label="GitHub"
+          class="inline-flex size-9 items-center justify-center rounded-full transition-colors hover:bg-white hover:text-ink"
+          href="https://github.com/entaku0818"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          <svg
+            aria-hidden="true"
+            class="svg-inline--fa fa-github"
+            data-icon="github"
+            data-prefix="fab"
+            role="img"
+            viewBox="0 0 512 512"
+          >
+            <path
+              d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
 </DocumentFragment>
 `;

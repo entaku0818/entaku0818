@@ -1,141 +1,93 @@
-import '@fortawesome/fontawesome-svg-core/styles.css'
 import labels from '../content/labels'
 import useActiveSection from '../hocks/useActiveSection'
-import useScrolled from '../hocks/useScrolled'
 import type { Lang } from '../content/profile'
-import type { JSX } from 'react'
-
-const navLinkClass = 'text-sm text-muted hover:text-ink transition-colors'
-
-/** 英語ロケールは /en 配下に出るため、リンクは自分で接頭辞を付ける */
-const localePath = (lang: Lang, path: string) =>
-  lang === 'en' ? `/en${path}` : path || '/'
+import { pageContainerClass } from './pageLayout'
+import {
+  contactHref,
+  localePath,
+  siteNavigation,
+  type SitePath,
+} from './siteNavigation'
 
 export type HeaderSection = { id: string; label: string }
 
-export type HeaderProps = {
-  lang?: Lang
-  /** 表示中のページのパス。言語切り替えで同じページに留まるために使う */
-  path?: string
-  /** 同一ページ内のアンカー。渡すとスクロールに追従してアクティブ表示する */
+type HeaderProps = {
+  lang: Lang
+  path: SitePath
   sections?: HeaderSection[]
-  /** 右端に出す「ご相談」ボタンのリンク先。省略すると出さない */
-  ctaHref?: string
-  ctaLabel?: string
 }
 
-export const Header = ({
-  lang = 'ja',
-  path = '',
-  sections = [],
-  ctaHref,
-  ctaLabel,
-}: HeaderProps): JSX.Element => {
+export const Header = ({ lang, path, sections = [] }: HeaderProps) => {
   const l = labels[lang]
   const otherLang: Lang = lang === 'ja' ? 'en' : 'ja'
-  const activeId = useActiveSection(sections.map((section) => section.id))
-  const scrolled = useScrolled()
+  const activeId = useActiveSection(sections.map(({ id }) => id))
 
   return (
-    <header
-      className={`fixed top-0 z-50 w-full transition-all duration-300 ${
-        scrolled
-          ? 'border-b border-hairline/70 bg-white/80 py-2.5 backdrop-blur-xl'
-          : 'border-b border-transparent bg-white/70 py-4 backdrop-blur-xl'
-      }`}
-    >
-      <div className="container mx-auto flex items-center gap-4 px-6">
-        <a
-          href={localePath(lang, '')}
-          className="text-base font-semibold tracking-[0.18em] text-ink transition-colors hover:text-accent"
-        >
-          ENTAKU
-        </a>
-
-        <nav className="ml-auto hidden items-center gap-7 md:flex">
-          {sections.map((section) => (
-            <a
-              key={section.id}
-              href={`#${section.id}`}
-              aria-current={activeId === section.id ? 'true' : undefined}
-              className={`relative text-sm transition-colors ${
-                activeId === section.id
-                  ? 'font-medium text-ink'
-                  : 'text-muted hover:text-ink'
-              }`}
-            >
-              {section.label}
-              <span
-                aria-hidden="true"
-                className={`absolute -bottom-2 left-0 h-px bg-ink transition-all duration-300 ${
-                  activeId === section.id ? 'w-full' : 'w-0'
-                }`}
-              />
-            </a>
-          ))}
-          {sections.length > 0 && (
-            <span aria-hidden="true" className="h-3.5 w-px bg-hairline" />
-          )}
-          <a href={localePath(lang, '/personal')} className={navLinkClass}>
-            {l.nav.personal}
-          </a>
-          <a href={localePath(lang, '/articles')} className={navLinkClass}>
-            {l.nav.articles}
+    <header className="site-header fixed inset-x-0 top-0 z-50 border-b border-hairline/70 bg-white/95 backdrop-blur-xl">
+      <div
+        className={`${pageContainerClass} md:flex md:items-center md:justify-between md:gap-6`}
+      >
+        <div className="flex h-(--header-row-height) items-center justify-between gap-6">
+          <a
+            href={localePath(lang, '')}
+            className="inline-flex min-h-10 items-center text-base font-semibold tracking-[0.18em] text-ink transition-colors hover:text-accent"
+          >
+            ENTAKU
           </a>
           <a
             href={localePath(otherLang, path)}
-            className="text-sm text-accent transition-colors hover:text-accent-hover"
+            hrefLang={otherLang}
+            lang={otherLang}
+            className="inline-flex min-h-10 items-center px-2 text-sm font-medium whitespace-nowrap text-accent hover:underline"
           >
             {l.switchLangLabel}
           </a>
-        </nav>
-
-        {/*
-          モバイルは横幅が足りないので段を折らずに絞る。
-          CTAがあるページはCTA優先、無いページはページ間のリンクを残す。
-        */}
-        <div className="ml-auto flex items-center gap-3 md:ml-0 md:hidden">
-          {!ctaHref && (
-            <>
-              <a
-                href={localePath(lang, '/personal')}
-                className="text-xs text-muted transition-colors hover:text-ink"
-              >
-                {l.nav.personal}
-              </a>
-              <a
-                href={localePath(lang, '/articles')}
-                className="text-xs text-muted transition-colors hover:text-ink"
-              >
-                {l.nav.articles}
-              </a>
-            </>
-          )}
-          <a
-            href={localePath(otherLang, path)}
-            className="text-xs text-accent transition-colors hover:text-accent-hover"
-          >
-            {l.switchLangLabel}
-          </a>
-          {ctaHref && ctaLabel && (
-            <a
-              href={ctaHref}
-              className="rounded-full bg-accent px-4 py-1.5 text-xs font-medium text-white transition-colors hover:bg-accent-hover"
-            >
-              {ctaLabel}
-            </a>
-          )}
         </div>
 
-        {ctaHref && ctaLabel && (
-          <a
-            href={ctaHref}
-            className="hidden rounded-full bg-accent px-5 py-2 text-sm font-medium text-white transition-colors hover:bg-accent-hover md:inline-block"
+        <div className="flex h-(--header-subnav-height) items-center justify-between gap-2 md:h-(--header-row-height) md:gap-6">
+          <nav
+            aria-label={l.nav.primaryLabel}
+            className="flex h-full items-stretch gap-1 sm:gap-3"
           >
-            {ctaLabel}
+            {siteNavigation.map(({ key, path: tabPath }) => (
+              <a
+                key={key}
+                href={localePath(lang, tabPath)}
+                aria-current={path === tabPath ? 'page' : undefined}
+                className="inline-flex items-center border-b-2 border-transparent px-2 text-sm font-medium whitespace-nowrap text-ink/70 transition-colors hover:text-ink aria-[current=page]:border-accent aria-[current=page]:text-ink sm:px-3"
+              >
+                {l.nav[key]}
+              </a>
+            ))}
+          </nav>
+          <a
+            href={contactHref(lang, path)}
+            className="inline-flex min-h-9 shrink-0 items-center rounded-full bg-accent px-3 text-xs font-medium whitespace-nowrap text-white transition-colors hover:bg-accent-hover md:px-5 md:text-sm"
+          >
+            {l.nav.contact}
           </a>
-        )}
+        </div>
       </div>
+
+      {sections.length > 0 && (
+        <div className="hidden h-(--header-subnav-height) border-t border-hairline/50 md:block">
+          <nav
+            aria-label={l.nav.sectionsLabel}
+            className={`${pageContainerClass} flex h-full items-stretch justify-end gap-5`}
+          >
+            {sections.map(({ id, label }) => (
+              <a
+                key={id}
+                href={`#${id}`}
+                aria-current={activeId === id ? 'location' : undefined}
+                className="inline-flex items-center border-b border-transparent px-1 text-sm whitespace-nowrap text-ink/70 transition-colors hover:text-ink aria-[current=location]:border-ink aria-[current=location]:text-ink"
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+        </div>
+      )}
     </header>
   )
 }
