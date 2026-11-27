@@ -108,7 +108,7 @@ exports[`Home page matches snapshot 1`] = `
               entaku
             </p>
             <h1
-              class="wrap-jp text-[2.75rem] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl mx-auto mt-6 max-w-4xl lg:text-7xl"
+              class="wrap-jp text-[clamp(2.125rem,9.5vw,2.75rem)] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl mx-auto mt-6 max-w-4xl lg:text-7xl"
             >
               アプリを作っています。
             </h1>

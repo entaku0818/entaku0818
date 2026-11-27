@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 
 export const pageContainerClass = 'mx-auto w-full max-w-6xl px-4 sm:px-6'
 export const pageTitleClass =
-  'wrap-jp text-[2.75rem] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl'
+  'wrap-jp text-[clamp(2.125rem,9.5vw,2.75rem)] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl'
 export const cardClass = 'rounded-2xl border border-hairline/70 bg-white'
 export const tagClass =
   'inline-flex items-center gap-1.5 rounded-full bg-surface px-2.5 py-1 text-xs font-medium text-ink/70'
