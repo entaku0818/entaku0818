@@ -32,8 +32,11 @@ Product Design index → user-context preflight（saved contextなし）→ get-
 - lint、type-check、readme:check成功。Jest6suite/72tests成功、日英snapshot更新。
 - 最終production build成功、静的12ページ生成。既存lib/personal.tsのNFTトレース警告1件あり。
 - ローカルHTTPで日英トップの新見出し、4万表示、注記・開発歴カードの不在、Personalの計測文、Articles各14記事を確認。
-- Chromeの操作が他の手動操作と競合するため、最終描画は本番公開後に改めて確認する。
-- SHA、deploy、本番結果は後追記。
+- Chromeで日英desktopと320 CSS pxを確認。見出しは両言語2行で収まり、文字切れなし。最終本番も日英とも目視済み。
+- 公開実装SHA `91e2c55defe138abf15e88bcc31d85157d930248`、main push/ls-remote一致。既存3コミットは`preserved/pre-download-metric-20261209`へ保全。
+- [CI成功](https://github.com/entaku0818/entaku0818/actions/runs/48096009160)、[Vercel production成功](https://vercel.com/entaku0818s-projects/entaku0818.github.io/E15jtvD5oExRJX7ZRdBNtWgvARWH)。本番日英6ページのHTTP読戻し成功。トップの新訴求・4万DL・2カード・削除結果、Personal計測文、記事14件ずつを確認。
+- ローカル限定画像: `/private/tmp/entaku-after-desktop.png`、`/private/tmp/entaku-after-mobile.png`、`/private/tmp/entaku-after-en-mobile.png`、`/private/tmp/entaku-production-ja.png`、`/private/tmp/entaku-production-en.png`。ブラウザのbookmark等を含むため公開repoへ追加していない。
+- 未確認: 実メール送信、新デザインの実装（選択待ち）、全アプリ精密累計、Android累計。フォームのロジック／APIは今回変更せず、既存のバリデーション・レート制限・送信処理のテストは成功。
 
 ## 画像案（チャットで表示された順）
 

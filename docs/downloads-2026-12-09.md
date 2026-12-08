@@ -36,7 +36,13 @@ App Store Connectへ本人の既存ログインで読取のみ実施。各アプ
 - Jest 6 suite / 72 tests成功、日英snapshot更新済み。紹介アプリ数をヒーロー値と同一視する既存テストを累計下限と削除対象の不在の検証へ変更。
 - `npm run build` 成功（12静的ページ生成）。初回sandbox内Turbopack最適化が進まず、今回のプロセスだけ終了し通常権限環境で再実行して成功。`lib/personal.ts`由来のNFTトレース警告1件があるがビルドは成功。今回対象外の既存ファイルを変更して警告除去は行っていない。
 - buildが自動更新した`next-env.d.ts`は元に戻して今回変更に含めない。
-- ローカルChrome描画、本番公開結果は後追記。
+- ローカルChromeで日英desktop／320 CSS pxの描画を確認。日本語見出しは2行で「つくる。測る。／改善する。」、英語も2行で収まり、文字切れなし。全体デザイン改善自体は画像案の選択待ち。
+- 公開実装SHA: `91e2c55defe138abf15e88bcc31d85157d930248`。main通常push済み、ls-remote一致確認。既存3コミットは保存ブランチの45f5f41へ保全済み。
+- [GitHub CI](https://github.com/entaku0818/entaku0818/actions/runs/48096009160): completed / success、Lint・Type Check・TestとBuild成功。
+- [Vercel production deployment](https://vercel.com/entaku0818s-projects/entaku0818.github.io/E15jtvD5oExRJX7ZRdBNtWgvARWH): success。GitHub deployment ID8383096876、対象SHA一致、2026-12-08T15:38:49Z（12/9 00:38:49 JST）。実deployment URL: https://entaku0818github-a4mwy7ys2-entaku0818s-projects.vercel.app
+- 2026-12-09 00:40 JST頃、本番 https://entaku.dev/ と /en をChromeで目視。最終値「累計4万DL以上」「40K+ downloads」、4.2評価、2カード構成、新見出し、長文DL注記・開発歴カードの削除を確認。既存count-upアニメーションの途中値を最終値とせず、停止後に照合。
+- 本番日英6ページをcurl（TLS検証あり）で取得し、新見出し・数値・削除・Personal計測文章・Articles各14記事を確認。日英フォーム1個ずつ、name/email/budget/message/websiteの既存項目が存在。実メール送信は未実施。
+- 生のブラウザ画像はbookmark等を含むため公開repoへ追加せず、`/private/tmp/entaku-production-ja.png`、`/private/tmp/entaku-production-en.png`へローカル限定保存。
 
 ## 未確認
 
