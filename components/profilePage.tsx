@@ -129,6 +129,9 @@ const Stat = ({ stat }: { stat: HeroStat }) => {
   return (
     <div className="text-center">
       <p className="text-4xl font-semibold tracking-tight text-ink sm:text-5xl">
+        {stat.prefix && (
+          <span className="text-2xl text-muted sm:text-3xl">{stat.prefix}</span>
+        )}
         <span ref={ref}>{display}</span>
         {stat.suffix && (
           <span className="text-2xl text-muted sm:text-3xl">{stat.suffix}</span>
@@ -182,8 +185,8 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
   const title = `${profile.name} - ${profile.role}`
   // セクションを取るのは featured のものだけ。README には残り全部が載る
   const featured = featuredApps(profile)
-  // 数字は画面に並ぶセクション数と合わせる（数えた人がズレないように）
-  const stats = l.hero.stats(featured.length)
+  // 累計DLは確認済みの下限。根拠と範囲はdocsに記録する。
+  const stats = l.hero.stats()
 
   const sections = [
     { id: 'apps', label: l.nav.apps },
@@ -263,7 +266,7 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
           </Reveal>
 
           <Reveal delay={220}>
-            <dl className="mx-auto mt-20 grid max-w-3xl grid-cols-1 gap-12 border-t border-hairline/70 pt-14 sm:grid-cols-3 sm:gap-8">
+            <dl className="mx-auto mt-20 grid max-w-3xl grid-cols-1 gap-12 border-t border-hairline/70 pt-14 sm:grid-cols-2 sm:gap-8">
               {stats.map((stat) => (
                 <Stat key={stat.label} stat={stat} />
               ))}

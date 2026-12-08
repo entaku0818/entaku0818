@@ -1,10 +1,12 @@
 import type { Lang } from './profile'
+import { lifetimeDownloadLowerBound } from './downloads'
 
 /** ヒーローでカウントアップさせる数値。value は数、それ以外は飾り */
 export type HeroStat = {
   value: number
   /** 小数点以下の桁数。省略時は整数として扱う */
   decimals?: number
+  prefix?: string
   suffix?: string
   label: string
 }
@@ -54,8 +56,7 @@ export type Labels = {
     lead: string
     primaryCta: string
     secondaryCta: string
-    /** 配信中アプリの本数は personalApps から数えるので引数で受ける */
-    stats: (releasedAppCount: number) => HeroStat[]
+    stats: () => HeroStat[]
   }
   apps: {
     eyebrow: string
@@ -142,23 +143,23 @@ export const labels: Record<Lang, Labels> = {
       articles: 'Articles',
     },
     hero: {
-      headline: 'アプリを作っています。',
-      stack: 'iOS ・ Android ・ Go',
-      lead: 'モバイルアプリエンジニアのentakuです。TVerでiOSの開発をしながら、個人でも録音・読み上げ・クリップボードなどのアプリを作っています。',
+      headline: 'つくる。測る。改善する。',
+      stack: 'Mobile ・ Web ・ Backend ・ Analytics',
+      lead: 'フロントエンドからバックエンドまで、プロダクトを一貫して開発するエンジニアのentakuです。iOS・Android・Webの実装に加え、計測設計・データ分析・効果測定にも取り組み、開発と改善の両面からサービスを支えます。',
       primaryCta: '開発のご相談',
       secondaryCta: '個人開発を見る',
-      stats: (releasedAppCount) => [
+      stats: () => [
         {
-          value: releasedAppCount,
-          suffix: '本',
-          label: 'ここで紹介する個人開発アプリ',
+          value: lifetimeDownloadLowerBound / 10000,
+          prefix: '累計',
+          suffix: '万DL以上',
+          label: '個人開発アプリの累計ダウンロード数',
         },
         {
           value: 4.2,
           decimals: 1,
           label: 'シンプル録音の評価（日本・214件／2026年10月22日）',
         },
-        { value: 13, suffix: '年+', label: 'ソフトウェア開発歴' },
       ],
     },
     apps: {
@@ -171,7 +172,7 @@ export const labels: Record<Lang, Labels> = {
     },
     about: {
       eyebrow: 'About',
-      title: 'できること',
+      title: '開発と改善を、一貫して。',
     },
     more: {
       eyebrow: 'More',
@@ -181,7 +182,7 @@ export const labels: Record<Lang, Labels> = {
     contact: {
       eyebrow: 'Contact',
       title: '開発のご相談',
-      lead: 'iOS / Android アプリの新規開発、既存アプリの改善、技術相談など。まずはざっくりした内容で構いません。',
+      lead: 'アプリ・Web・バックエンドの開発から、計測設計やデータをもとにした改善まで。開発を中心に、必要に応じて設計のご相談にも対応します。作りたいものや、いま困っていることをお聞かせください。',
       name: 'お名前',
       namePlaceholder: '山田 太郎',
       email: '連絡先メールアドレス',
@@ -212,7 +213,7 @@ export const labels: Record<Lang, Labels> = {
           too_long: '文字数が多すぎます。',
         })[code],
     },
-    footerNote: 'モバイルアプリ開発のご相談はいつでもどうぞ。',
+    footerNote: '開発から計測・改善まで、お気軽にご相談ください。',
   },
   en: {
     overview: 'Overview',
@@ -249,20 +250,23 @@ export const labels: Record<Lang, Labels> = {
       articles: 'Articles',
     },
     hero: {
-      headline: 'I build apps.',
-      stack: 'iOS · Android · Go',
-      lead: 'I’m entaku, a mobile app developer. I work on iOS at TVer and build my own apps for voice recording, text-to-speech and clipboard management.',
+      headline: 'Build. Measure. Improve.',
+      stack: 'Mobile · Web · Backend · Analytics',
+      lead: 'I’m entaku, a product engineer building across frontend and backend. Alongside iOS, Android and web development, I design measurement, analyze data and evaluate product changes to guide the next improvement.',
       primaryCta: 'Start a project',
       secondaryCta: 'See the apps',
-      stats: (releasedAppCount) => [
-        { value: releasedAppCount, label: 'Featured personal apps' },
+      stats: () => [
+        {
+          value: lifetimeDownloadLowerBound / 1000,
+          suffix: 'K+ downloads',
+          label: 'Lifetime downloads of my apps',
+        },
         {
           value: 4.2,
           decimals: 1,
           label:
             'Simple Voice Recorder rating (Japan, 214 ratings; Oct 22, 2026)',
         },
-        { value: 13, suffix: '+', label: 'Years building software' },
       ],
     },
     apps: {
@@ -275,7 +279,7 @@ export const labels: Record<Lang, Labels> = {
     },
     about: {
       eyebrow: 'About',
-      title: 'What I can do for you',
+      title: 'From building to improving.',
     },
     more: {
       eyebrow: 'More',
@@ -285,7 +289,7 @@ export const labels: Record<Lang, Labels> = {
     contact: {
       eyebrow: 'Contact',
       title: 'Start a project',
-      lead: 'New iOS or Android apps, improving an app you already have, or just a technical question. A rough outline is enough to start.',
+      lead: 'Apps, web interfaces and backends, or measurement and improvements informed by data. My focus is hands-on development, with design and architecture advice when needed. Tell me what you want to build or improve.',
       name: 'Your name',
       namePlaceholder: 'Jane Doe',
       email: 'Email',
@@ -315,7 +319,8 @@ export const labels: Record<Lang, Labels> = {
           too_long: 'This is too long.',
         })[code],
     },
-    footerNote: 'Always happy to talk about a mobile app.',
+    footerNote:
+      'Let’s talk about building, measuring and improving your product.',
   },
 }
 

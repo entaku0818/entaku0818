@@ -13,7 +13,7 @@ describe('Home page in English', () => {
   it('renders the English role', () => {
     const { getAllByText } = render(<Home lang="en" />, {})
     expect(
-      getAllByText('Senior iOS Engineer — Video Streaming & Ad Tech').length,
+      getAllByText('Product Engineer — Mobile, Web & Backend').length,
     ).toBeGreaterThan(0)
   })
 

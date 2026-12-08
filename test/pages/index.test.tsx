@@ -34,16 +34,16 @@ describe('Home page', () => {
     )
   })
 
-  it('matches the hero count to the number of app sections on the page', () => {
+  it('shows the verified lifetime lower bound without the removed cards', () => {
     const { container, getByText } = render(<Home />, {})
-    const [appCountStat] = labels.ja.hero.stats(featuredApps(profileJa).length)
+    const [downloadStat] = labels.ja.hero.stats()
 
-    expect(featuredApps(profileJa)).toHaveLength(3)
-    expect(container.querySelectorAll('section[data-app]')).toHaveLength(
-      appCountStat.value,
-    )
-    expect(getByText(appCountStat.label)).toBeTruthy()
-    expect(getByText(String(appCountStat.value))).toBeTruthy()
+    expect(container.querySelectorAll('section[data-app]')).toHaveLength(3)
+    expect(downloadStat.value).toBe(4)
+    expect(getByText('万DL以上')).toBeTruthy()
+    expect(getByText(downloadStat.label)).toBeTruthy()
+    expect(container.textContent).not.toContain('ソフトウェア開発歴')
+    expect(container.textContent).not.toContain('Android除外')
   })
 
   it('shows every personal app with its name as a heading, in data order', () => {

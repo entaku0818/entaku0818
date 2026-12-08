@@ -2,10 +2,11 @@
 
 *日本語版: [README.md](README.md)*
 
-- Mobile app engineer writing software since 2013. I started out on infrastructure and web systems at an SIer, then moved my focus to iOS and Android.
+- I build across frontend and backend. I started in infrastructure and web development in 2013, then expanded into iOS, Android, and Go / Firebase backends.
 - iOS lead at TVer, one of Japan's largest free ad-supported streaming services. I rebuilt the playback stack with The Composable Architecture, work on the ad integration around it, and supported streaming of the Milano Cortina 2026 Winter Olympics.
 - At Voicy I brought the recording app in-house from an outsourced team, reaching 80%+ test coverage on new modules and cutting post-release bug reports by roughly 40%.
 - On my own I ship several apps, including Simple Voice Recorder, Voice Narrator, ClipKit and Festory — along with the Go / Firebase backends and on-device AI behind them.
+- In my own apps, I also design measurement and analyze usage and product changes. I use the findings to decide what to improve next, keeping data gaps and reporting conditions in view.
 - Five talks at iOSDC Japan (2020–2026). I help organize Swift愛好会 (Swift Lovers) and have volunteered as DroidKaigi staff.
 
 ## Timeline
@@ -28,9 +29,9 @@
 
 ## What I do best
 
-- Video playback and ad monetization on mobile — player architecture, live and VOD
-- Audio and live streaming infrastructure
-- Product-minded engineering — deciding what to build from a business perspective, not only a technical one
+- Frontend through backend — I build iOS, Android and web interfaces, along with the APIs and data services behind them, considering both the user experience and day-to-day operations.
+- Measurement and analysis — I design measurement around product questions, analyze usage and evaluate changes, checking data gaps and reporting conditions before deciding what to improve.
+- Development through iteration — I draw on video and audio streaming work and on designing, shipping and running my own apps to build, learn and improve in small steps.
 
 # Output
 

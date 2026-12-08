@@ -110,17 +110,17 @@ exports[`Home page in English matches snapshot 1`] = `
             <h1
               class="wrap-jp text-[clamp(2.125rem,9.5vw,2.75rem)] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl mx-auto mt-6 max-w-4xl lg:text-7xl"
             >
-              I build apps.
+              Build. Measure. Improve.
             </h1>
             <p
               class="mt-6 text-lg font-medium tracking-tight text-muted sm:text-2xl"
             >
-              iOS · Android · Go
+              Mobile · Web · Backend · Analytics
             </p>
             <p
               class="wrap-jp mx-auto mt-7 max-w-2xl text-base leading-relaxed text-pretty text-ink/70 sm:text-lg"
             >
-              I’m entaku, a mobile app developer. I work on iOS at TVer and build my own apps for voice recording, text-to-speech and clipboard management.
+              I’m entaku, a product engineer building across frontend and backend. Alongside iOS, Android and web development, I design measurement, analyze data and evaluate product changes to guide the next improvement.
             </p>
           </div>
         </div>
@@ -159,7 +159,7 @@ exports[`Home page in English matches snapshot 1`] = `
             style="transition-delay: 220ms;"
           >
             <dl
-              class="mx-auto mt-20 grid max-w-3xl grid-cols-1 gap-12 border-t border-hairline/70 pt-14 sm:grid-cols-3 sm:gap-8"
+              class="mx-auto mt-20 grid max-w-3xl grid-cols-1 gap-12 border-t border-hairline/70 pt-14 sm:grid-cols-2 sm:gap-8"
             >
               <div
                 class="text-center"
@@ -168,13 +168,18 @@ exports[`Home page in English matches snapshot 1`] = `
                   class="text-4xl font-semibold tracking-tight text-ink sm:text-5xl"
                 >
                   <span>
-                    3
+                    40
+                  </span>
+                  <span
+                    class="text-2xl text-muted sm:text-3xl"
+                  >
+                    K+ downloads
                   </span>
                 </p>
                 <p
                   class="mx-auto mt-3 max-w-[15rem] text-xs leading-snug text-muted"
                 >
-                  Featured personal apps
+                  Lifetime downloads of my apps
                 </p>
               </div>
               <div
@@ -191,27 +196,6 @@ exports[`Home page in English matches snapshot 1`] = `
                   class="mx-auto mt-3 max-w-[15rem] text-xs leading-snug text-muted"
                 >
                   Simple Voice Recorder rating (Japan, 214 ratings; Oct 22, 2026)
-                </p>
-              </div>
-              <div
-                class="text-center"
-              >
-                <p
-                  class="text-4xl font-semibold tracking-tight text-ink sm:text-5xl"
-                >
-                  <span>
-                    13
-                  </span>
-                  <span
-                    class="text-2xl text-muted sm:text-3xl"
-                  >
-                    +
-                  </span>
-                </p>
-                <p
-                  class="mx-auto mt-3 max-w-[15rem] text-xs leading-snug text-muted"
-                >
-                  Years building software
                 </p>
               </div>
             </dl>
@@ -789,7 +773,7 @@ exports[`Home page in English matches snapshot 1`] = `
               <h2
                 class="wrap-jp mt-4 text-4xl font-semibold tracking-tight text-balance text-ink sm:text-5xl"
               >
-                What I can do for you
+                From building to improving.
               </h2>
             </div>
           </div>
@@ -812,12 +796,12 @@ exports[`Home page in English matches snapshot 1`] = `
                 <h3
                   class="mt-7 text-xl leading-snug font-semibold tracking-tight text-ink wrap-jp"
                 >
-                  Video playback and ad monetization on mobile
+                  Frontend through backend
                 </h3>
                 <p
                   class="mt-4 text-sm leading-relaxed text-muted wrap-jp"
                 >
-                  player architecture, live and VOD
+                  I build iOS, Android and web interfaces, along with the APIs and data services behind them, considering both the user experience and day-to-day operations.
                 </p>
               </div>
             </div>
@@ -838,8 +822,13 @@ exports[`Home page in English matches snapshot 1`] = `
                 <h3
                   class="mt-7 text-xl leading-snug font-semibold tracking-tight text-ink wrap-jp"
                 >
-                  Audio and live streaming infrastructure
+                  Measurement and analysis
                 </h3>
+                <p
+                  class="mt-4 text-sm leading-relaxed text-muted wrap-jp"
+                >
+                  I design measurement around product questions, analyze usage and evaluate changes, checking data gaps and reporting conditions before deciding what to improve.
+                </p>
               </div>
             </div>
           </div>
@@ -859,12 +848,12 @@ exports[`Home page in English matches snapshot 1`] = `
                 <h3
                   class="mt-7 text-xl leading-snug font-semibold tracking-tight text-ink wrap-jp"
                 >
-                  Product-minded engineering
+                  Development through iteration
                 </h3>
                 <p
                   class="mt-4 text-sm leading-relaxed text-muted wrap-jp"
                 >
-                  deciding what to build from a business perspective, not only a technical one
+                  I draw on video and audio streaming work and on designing, shipping and running my own apps to build, learn and improve in small steps.
                 </p>
               </div>
             </div>
@@ -896,7 +885,7 @@ exports[`Home page in English matches snapshot 1`] = `
                     <span
                       class="wrap-jp leading-relaxed text-ink/80"
                     >
-                      Mobile app engineer writing software since 2013. I started out on infrastructure and web systems at an SIer, then moved my focus to iOS and Android.
+                      I build across frontend and backend. I started in infrastructure and web development in 2013, then expanded into iOS, Android, and Go / Firebase backends.
                     </span>
                   </li>
                   <li
@@ -936,6 +925,19 @@ exports[`Home page in English matches snapshot 1`] = `
                       class="wrap-jp leading-relaxed text-ink/80"
                     >
                       On my own I ship several apps, including Simple Voice Recorder, Voice Narrator, ClipKit and Festory — along with the Go / Firebase backends and on-device AI behind them.
+                    </span>
+                  </li>
+                  <li
+                    class="flex items-start gap-3"
+                  >
+                    <span
+                      aria-hidden="true"
+                      class="mt-[9px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"
+                    />
+                    <span
+                      class="wrap-jp leading-relaxed text-ink/80"
+                    >
+                      In my own apps, I also design measurement and analyze usage and product changes. I use the findings to decide what to improve next, keeping data gaps and reporting conditions in view.
                     </span>
                   </li>
                   <li
@@ -1485,7 +1487,7 @@ exports[`Home page in English matches snapshot 1`] = `
               <p
                 class="wrap-jp mt-5 text-lg leading-relaxed text-muted sm:text-xl"
               >
-                New iOS or Android apps, improving an app you already have, or just a technical question. A rough outline is enough to start.
+                Apps, web interfaces and backends, or measurement and improvements informed by data. My focus is hands-on development, with design and architecture advice when needed. Tell me what you want to build or improve.
               </p>
             </div>
           </div>
@@ -3785,11 +3787,11 @@ exports[`Home page in English matches snapshot 1`] = `
         <p
           class="mt-1.5"
         >
-          Senior iOS Engineer — Video Streaming & Ad Tech
+          Product Engineer — Mobile, Web & Backend
         </p>
       </div>
       <p>
-        Always happy to talk about a mobile app.
+        Let’s talk about building, measuring and improving your product.
       </p>
       <nav
         aria-label="Footer navigation"

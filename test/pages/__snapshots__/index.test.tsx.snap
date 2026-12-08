@@ -110,17 +110,17 @@ exports[`Home page matches snapshot 1`] = `
             <h1
               class="wrap-jp text-[clamp(2.125rem,9.5vw,2.75rem)] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl mx-auto mt-6 max-w-4xl lg:text-7xl"
             >
-              アプリを作っています。
+              つくる。測る。改善する。
             </h1>
             <p
               class="mt-6 text-lg font-medium tracking-tight text-muted sm:text-2xl"
             >
-              iOS ・ Android ・ Go
+              Mobile ・ Web ・ Backend ・ Analytics
             </p>
             <p
               class="wrap-jp mx-auto mt-7 max-w-2xl text-base leading-relaxed text-pretty text-ink/70 sm:text-lg"
             >
-              モバイルアプリエンジニアのentakuです。TVerでiOSの開発をしながら、個人でも録音・読み上げ・クリップボードなどのアプリを作っています。
+              フロントエンドからバックエンドまで、プロダクトを一貫して開発するエンジニアのentakuです。iOS・Android・Webの実装に加え、計測設計・データ分析・効果測定にも取り組み、開発と改善の両面からサービスを支えます。
             </p>
           </div>
         </div>
@@ -159,7 +159,7 @@ exports[`Home page matches snapshot 1`] = `
             style="transition-delay: 220ms;"
           >
             <dl
-              class="mx-auto mt-20 grid max-w-3xl grid-cols-1 gap-12 border-t border-hairline/70 pt-14 sm:grid-cols-3 sm:gap-8"
+              class="mx-auto mt-20 grid max-w-3xl grid-cols-1 gap-12 border-t border-hairline/70 pt-14 sm:grid-cols-2 sm:gap-8"
             >
               <div
                 class="text-center"
@@ -167,19 +167,24 @@ exports[`Home page matches snapshot 1`] = `
                 <p
                   class="text-4xl font-semibold tracking-tight text-ink sm:text-5xl"
                 >
+                  <span
+                    class="text-2xl text-muted sm:text-3xl"
+                  >
+                    累計
+                  </span>
                   <span>
-                    3
+                    4
                   </span>
                   <span
                     class="text-2xl text-muted sm:text-3xl"
                   >
-                    本
+                    万DL以上
                   </span>
                 </p>
                 <p
                   class="mx-auto mt-3 max-w-[15rem] text-xs leading-snug text-muted"
                 >
-                  ここで紹介する個人開発アプリ
+                  個人開発アプリの累計ダウンロード数
                 </p>
               </div>
               <div
@@ -196,27 +201,6 @@ exports[`Home page matches snapshot 1`] = `
                   class="mx-auto mt-3 max-w-[15rem] text-xs leading-snug text-muted"
                 >
                   シンプル録音の評価（日本・214件／2026年10月22日）
-                </p>
-              </div>
-              <div
-                class="text-center"
-              >
-                <p
-                  class="text-4xl font-semibold tracking-tight text-ink sm:text-5xl"
-                >
-                  <span>
-                    13
-                  </span>
-                  <span
-                    class="text-2xl text-muted sm:text-3xl"
-                  >
-                    年+
-                  </span>
-                </p>
-                <p
-                  class="mx-auto mt-3 max-w-[15rem] text-xs leading-snug text-muted"
-                >
-                  ソフトウェア開発歴
                 </p>
               </div>
             </dl>
@@ -794,7 +778,7 @@ exports[`Home page matches snapshot 1`] = `
               <h2
                 class="wrap-jp mt-4 text-4xl font-semibold tracking-tight text-balance text-ink sm:text-5xl"
               >
-                できること
+                開発と改善を、一貫して。
               </h2>
             </div>
           </div>
@@ -817,8 +801,13 @@ exports[`Home page matches snapshot 1`] = `
                 <h3
                   class="mt-7 text-xl leading-snug font-semibold tracking-tight text-ink wrap-jp"
                 >
-                  モバイルアプリの開発、アーキテクチャ設計
+                  フロントからバックエンドまで
                 </h3>
+                <p
+                  class="mt-4 text-sm leading-relaxed text-muted wrap-jp"
+                >
+                  iOS・Android・Webと、その裏側のAPI・データ基盤を一貫して開発します。画面とサーバーの両方から、使いやすさと運用のしやすさを考えます。
+                </p>
               </div>
             </div>
           </div>
@@ -838,8 +827,13 @@ exports[`Home page matches snapshot 1`] = `
                 <h3
                   class="mt-7 text-xl leading-snug font-semibold tracking-tight text-ink wrap-jp"
                 >
-                  音声配信 / ライブ配信の仕組み作り
+                  計測設計・データ分析・効果測定
                 </h3>
+                <p
+                  class="mt-4 text-sm leading-relaxed text-muted wrap-jp"
+                >
+                  知りたいことに合わせて計測を設計し、利用状況や施策前後の変化を読み解きます。欠測や集計条件も確かめながら、次の改善を考えます。
+                </p>
               </div>
             </div>
           </div>
@@ -859,12 +853,12 @@ exports[`Home page matches snapshot 1`] = `
                 <h3
                   class="mt-7 text-xl leading-snug font-semibold tracking-tight text-ink wrap-jp"
                 >
-                  事業マインドを持ったプロダクト開発
+                  開発から改善まで
                 </h3>
                 <p
                   class="mt-4 text-sm leading-relaxed text-muted wrap-jp"
                 >
-                  技術だけでなく事業成長の視点から施策を考え、実行できるエンジニアを目指している
+                  動画・音声配信の開発経験と、個人アプリの企画・開発・運用経験を活かし、小さく作って確かめるサイクルを回します。
                 </p>
               </div>
             </div>
@@ -896,7 +890,7 @@ exports[`Home page matches snapshot 1`] = `
                     <span
                       class="wrap-jp leading-relaxed text-ink/80"
                     >
-                      2013年からソフトウェア開発に携わるモバイルアプリエンジニア。SIerでインフラ・Web開発を経験した後、iOS / Android に軸足を移しました。
+                      フロントエンドからバックエンドまで開発するエンジニアです。2013年にインフラ・Web開発からキャリアを始め、iOS / Android、Go / Firebaseへと開発領域を広げてきました。
                     </span>
                   </li>
                   <li
@@ -936,6 +930,19 @@ exports[`Home page matches snapshot 1`] = `
                       class="wrap-jp leading-relaxed text-ink/80"
                     >
                       個人ではシンプル録音・読み上げナレーター・ClipKit・Festory など複数のアプリを配信中。アプリだけでなく Go / Firebase のバックエンドやオンデバイスAIまで一人で作っています。
+                    </span>
+                  </li>
+                  <li
+                    class="flex items-start gap-3"
+                  >
+                    <span
+                      aria-hidden="true"
+                      class="mt-[9px] h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"
+                    />
+                    <span
+                      class="wrap-jp leading-relaxed text-ink/80"
+                    >
+                      個人開発では、利用状況や施策の効果を把握するための計測設計・データ分析にも取り組んでいます。実装して終わりにせず、得られたデータから改善点を考え、次の開発につなげます。
                     </span>
                   </li>
                   <li
@@ -1485,7 +1492,7 @@ exports[`Home page matches snapshot 1`] = `
               <p
                 class="wrap-jp mt-5 text-lg leading-relaxed text-muted sm:text-xl"
               >
-                iOS / Android アプリの新規開発、既存アプリの改善、技術相談など。まずはざっくりした内容で構いません。
+                アプリ・Web・バックエンドの開発から、計測設計やデータをもとにした改善まで。開発を中心に、必要に応じて設計のご相談にも対応します。作りたいものや、いま困っていることをお聞かせください。
               </p>
             </div>
           </div>
@@ -3808,11 +3815,11 @@ exports[`Home page matches snapshot 1`] = `
         <p
           class="mt-1.5"
         >
-          Mobile App Developer
+          Product Engineer — Mobile, Web & Backend
         </p>
       </div>
       <p>
-        モバイルアプリ開発のご相談はいつでもどうぞ。
+        開発から計測・改善まで、お気軽にご相談ください。
       </p>
       <nav
         aria-label="フッターナビゲーション"

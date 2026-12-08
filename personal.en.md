@@ -1,6 +1,6 @@
 # 📝 About this page
 
-This page is about me beyond the resume — how I think as an engineer, what I enjoy, and the books that shaped how I work. I hope it gives you a better sense of who I am.
+I build across frontend and backend, measure how products are used, and use what I learn to improve them. This page covers how I work and what I enjoy outside engineering.
 
 # 💼 How I think about work
 
@@ -18,6 +18,9 @@ This page is about me beyond the resume — how I think as an engineer, what I e
 - Testability matters more to me than having everything perfectly uniform
 
 ## How I work
+
+- In my own apps I work on measurement design, data analysis and evaluating product changes, as well as the app and backend implementation
+- Before interpreting a number, I check what it measures, the reporting period and the aggregation conditions, then use it to inform the next improvement
 
 - I keep the scope of each change small enough that it can actually be verified
 - I develop in small iterations to get feedback early
