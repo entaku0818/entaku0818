@@ -757,6 +757,63 @@ exports[`Home page matches snapshot 1`] = `
       </section>
     </div>
     <section
+      aria-labelledby="annual-activity-title"
+      class="bg-surface"
+    >
+      <div
+        class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-16 sm:py-24"
+      >
+        <div
+          class="mx-auto max-w-3xl"
+        >
+          <p
+            class="text-xs font-semibold tracking-[0.2em] text-muted uppercase"
+          >
+            GitHub Wrapped 2026
+          </p>
+          <h2
+            class="wrap-jp mt-4 text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
+            id="annual-activity-title"
+          >
+            年間開発活動
+          </h2>
+          <p
+            class="wrap-jp mt-4 leading-relaxed text-muted"
+          >
+            2026年のGitHubでの開発活動を、GitHub Wrappedにまとめました。
+          </p>
+          <a
+            class="mt-8 block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+            href="https://git-wrapped.com/2026/entaku0818"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <img
+              alt="entaku0818のGitHub Wrapped 2026 開発活動サマリー"
+              class="h-auto w-full rounded-2xl"
+              decoding="async"
+              height="630"
+              loading="lazy"
+              src="https://git-wrapped.com/api/github/wrapped-card?username=entaku0818&theme=0"
+              width="1200"
+            />
+          </a>
+          <div
+            class="mt-5"
+          >
+            <a
+              class="text-sm text-accent transition-colors hover:text-accent-hover"
+              href="https://git-wrapped.com/2026/entaku0818"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              GitHub Wrapped 2026の詳細を見る ›
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
       class="bg-white"
       id="about"
     >

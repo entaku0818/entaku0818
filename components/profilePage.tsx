@@ -294,6 +294,47 @@ export const ProfilePage = ({ lang }: { lang: Lang }): JSX.Element => {
         ))}
       </div>
 
+      <section aria-labelledby="annual-activity-title" className="bg-surface">
+        <div className={`${pageContainerClass} py-16 sm:py-24`}>
+          <div className="mx-auto max-w-3xl">
+            <p className="text-xs font-semibold tracking-[0.2em] text-muted uppercase">
+              GitHub Wrapped 2026
+            </p>
+            <h2
+              id="annual-activity-title"
+              className="wrap-jp mt-4 text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
+            >
+              {l.annualActivity.title}
+            </h2>
+            <p className="wrap-jp mt-4 leading-relaxed text-muted">
+              {l.annualActivity.lead}
+            </p>
+            <a
+              href="https://git-wrapped.com/2026/entaku0818"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+            >
+              <img
+                src="https://git-wrapped.com/api/github/wrapped-card?username=entaku0818&theme=0"
+                alt={l.annualActivity.alt}
+                width={1200}
+                height={630}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full rounded-2xl"
+              />
+            </a>
+            <div className="mt-5">
+              <ExternalLink
+                href="https://git-wrapped.com/2026/entaku0818"
+                label={l.annualActivity.link}
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* About */}
       <section id="about" className="bg-white">
         <div className={`${pageContainerClass} py-24 sm:py-32`}>

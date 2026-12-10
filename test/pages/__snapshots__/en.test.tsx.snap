@@ -752,6 +752,63 @@ exports[`Home page in English matches snapshot 1`] = `
       </section>
     </div>
     <section
+      aria-labelledby="annual-activity-title"
+      class="bg-surface"
+    >
+      <div
+        class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-16 sm:py-24"
+      >
+        <div
+          class="mx-auto max-w-3xl"
+        >
+          <p
+            class="text-xs font-semibold tracking-[0.2em] text-muted uppercase"
+          >
+            GitHub Wrapped 2026
+          </p>
+          <h2
+            class="wrap-jp mt-4 text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
+            id="annual-activity-title"
+          >
+            A year of building
+          </h2>
+          <p
+            class="wrap-jp mt-4 leading-relaxed text-muted"
+          >
+            A look back at my 2026 development activity on GitHub with GitHub Wrapped.
+          </p>
+          <a
+            class="mt-8 block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+            href="https://git-wrapped.com/2026/entaku0818"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <img
+              alt="GitHub Wrapped 2026 development activity summary for entaku0818"
+              class="h-auto w-full rounded-2xl"
+              decoding="async"
+              height="630"
+              loading="lazy"
+              src="https://git-wrapped.com/api/github/wrapped-card?username=entaku0818&theme=0"
+              width="1200"
+            />
+          </a>
+          <div
+            class="mt-5"
+          >
+            <a
+              class="text-sm text-accent transition-colors hover:text-accent-hover"
+              href="https://git-wrapped.com/2026/entaku0818"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              Explore GitHub Wrapped 2026 ›
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
       class="bg-white"
       id="about"
     >

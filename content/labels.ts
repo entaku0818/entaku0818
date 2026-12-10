@@ -68,6 +68,12 @@ export type Labels = {
     /** スクリーンショットが無いアプリの端末モックに入れる文言 */
     placeholder: string
   }
+  annualActivity: {
+    title: string
+    lead: string
+    alt: string
+    link: string
+  }
   about: {
     eyebrow: string
     title: string
@@ -169,6 +175,12 @@ export const labels: Record<Lang, Labels> = {
       unreleased: '未配信',
       highlights: '見どころ',
       placeholder: 'ストア未配信',
+    },
+    annualActivity: {
+      title: '年間開発活動',
+      lead: '2026年のGitHubでの開発活動を、GitHub Wrappedにまとめました。',
+      alt: 'entaku0818のGitHub Wrapped 2026 開発活動サマリー',
+      link: 'GitHub Wrapped 2026の詳細を見る',
     },
     about: {
       eyebrow: 'About',
@@ -276,6 +288,12 @@ export const labels: Record<Lang, Labels> = {
       unreleased: 'Not published',
       highlights: 'Highlights',
       placeholder: 'Not on the store',
+    },
+    annualActivity: {
+      title: 'A year of building',
+      lead: 'A look back at my 2026 development activity on GitHub with GitHub Wrapped.',
+      alt: 'GitHub Wrapped 2026 development activity summary for entaku0818',
+      link: 'Explore GitHub Wrapped 2026',
     },
     about: {
       eyebrow: 'About',
