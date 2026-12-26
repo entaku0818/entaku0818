@@ -110,7 +110,7 @@ exports[`Home page matches snapshot 1`] = `
             <h1
               class="wrap-jp text-[clamp(2.125rem,9.5vw,2.75rem)] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl mx-auto mt-6 max-w-4xl lg:text-7xl"
             >
-              つくる。測る。改善する。
+              仕事でも、趣味でも、アプリを作ってます。
             </h1>
             <p
               class="mt-6 text-lg font-medium tracking-tight text-muted sm:text-2xl"
@@ -120,7 +120,7 @@ exports[`Home page matches snapshot 1`] = `
             <p
               class="wrap-jp mx-auto mt-7 max-w-2xl text-base leading-relaxed text-pretty text-ink/70 sm:text-lg"
             >
-              フロントエンドからバックエンドまで、プロダクトを一貫して開発するエンジニアのentakuです。iOS・Android・Webの実装に加え、計測設計・データ分析・効果測定にも取り組み、開発と改善の両面からサービスを支えます。
+              entakuです。TVerでiOSアプリを作っています。個人開発でつい見てしまうのが、リリースした機能をどれくらいの人が使ってくれたか。数字を見て、次はどこを直そうかと考えている時間も好きです。
             </p>
           </div>
         </div>
@@ -237,7 +237,7 @@ exports[`Home page matches snapshot 1`] = `
                 <p
                   class="wrap-jp mt-5 text-lg leading-relaxed text-muted sm:text-xl"
                 >
-                  仕事とは別に、自分で企画して App Store / Google Play に出しているアプリです。
+                  録音したり、さっきコピーしたURLを探したり。普段のちょっとした手間を減らしたくて作ったアプリです。
                 </p>
               </div>
             </div>
@@ -298,6 +298,46 @@ exports[`Home page matches snapshot 1`] = `
                   </div>
                 </div>
               </div>
+              <div
+                class="mt-6 text-center"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  class="cursor-pointer rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white"
+                  type="button"
+                >
+                  <span
+                    aria-hidden="true"
+                  >
+                    ▶　
+                  </span>
+                  紹介動画を見る（30秒）
+                </button>
+                <dialog
+                  aria-label="シンプル録音 - ボイスレコーダー&長時間録音"
+                  class="m-auto rounded-2xl bg-black text-white backdrop:bg-black/75"
+                >
+                  <form
+                    class="text-right"
+                    method="dialog"
+                  >
+                    <button
+                      class="cursor-pointer px-5 py-3 text-sm"
+                    >
+                      閉じる ×
+                    </button>
+                  </form>
+                  <video
+                    aria-label="シンプル録音 - ボイスレコーダー&長時間録音"
+                    class="aspect-[9/16] w-[min(90vw,44dvh)]"
+                    controls=""
+                    lang="ja"
+                    playsinline=""
+                    preload="none"
+                    src="/apps/simple-recorder-ja.mp4"
+                  />
+                </dialog>
+              </div>
             </div>
             <div
               class="transition-[opacity,translate] duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)] translate-y-0 opacity-100 "
@@ -321,7 +361,7 @@ exports[`Home page matches snapshot 1`] = `
               <p
                 class="mt-6 max-w-xl leading-relaxed text-ink/70"
               >
-                ワンタップで録音を始められる音声レコーダー。iOS版ではWAV / AAC形式の録音、AB区間リピート、再生速度の変更、iCloud同期に対応。Gemini AIによる文字起こしとAI議事録も提供し、録音から振り返りまでを支援する。Android版も個人で開発・運用している。
+                録音した会議をあとから聞き返すとき、知りたいのは「あの話、結局どうなったっけ？」というところだったりします。iOS版では録音した音声を文字に起こして、議事録まで作れるようにしました。
               </p>
               <ul
                 class="mt-8 max-w-xl space-y-3 border-t border-hairline pt-6"
@@ -480,6 +520,46 @@ exports[`Home page matches snapshot 1`] = `
                   </div>
                 </div>
               </div>
+              <div
+                class="mt-6 text-center"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  class="cursor-pointer rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white"
+                  type="button"
+                >
+                  <span
+                    aria-hidden="true"
+                  >
+                    ▶　
+                  </span>
+                  紹介動画を見る（30秒）
+                </button>
+                <dialog
+                  aria-label="ClipKit - コピー履歴・クリップボード"
+                  class="m-auto rounded-2xl bg-black text-white backdrop:bg-black/75"
+                >
+                  <form
+                    class="text-right"
+                    method="dialog"
+                  >
+                    <button
+                      class="cursor-pointer px-5 py-3 text-sm"
+                    >
+                      閉じる ×
+                    </button>
+                  </form>
+                  <video
+                    aria-label="ClipKit - コピー履歴・クリップボード"
+                    class="aspect-[9/16] w-[min(90vw,44dvh)]"
+                    controls=""
+                    lang="ja"
+                    playsinline=""
+                    preload="none"
+                    src="/apps/clipkit-ja.mp4"
+                  />
+                </dialog>
+              </div>
             </div>
             <div
               class="transition-[opacity,translate] duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)] translate-y-0 opacity-100 lg:order-1"
@@ -498,12 +578,12 @@ exports[`Home page matches snapshot 1`] = `
               <p
                 class="wrap-jp mt-4 text-xl leading-snug font-medium text-muted sm:text-2xl"
               >
-                コピーした内容を、バックグラウンドでも取りこぼさない
+                さっきコピーしたURL、もう一度貼りたい。
               </p>
               <p
                 class="mt-6 max-w-xl leading-relaxed text-ink/70"
               >
-                Picture in Pictureを活用して、バックグラウンドでもコピー履歴を保存するアプリ。テキスト・画像・URLの保存、画像内の文字検索、カテゴリ自動分類、定型文、iCloud同期に対応。ウィジェットやカスタムキーボードから履歴を呼び出せるほか、Pro版ではCSV / Markdown形式のエクスポートや削除した履歴の復元も提供する。
+                友達にお店のURLを送ろうとして、先に住所をコピーしてしまう。そんなとき、もう一度お店を検索するのは面倒ですよね。ClipKitなら、メッセージを書いている途中でもキーボードからコピー履歴を開いて、そのまま貼り付けられます。
               </p>
               <ul
                 class="mt-8 max-w-xl space-y-3 border-t border-hairline pt-6"
@@ -757,63 +837,6 @@ exports[`Home page matches snapshot 1`] = `
       </section>
     </div>
     <section
-      aria-labelledby="annual-activity-title"
-      class="bg-surface"
-    >
-      <div
-        class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-16 sm:py-24"
-      >
-        <div
-          class="mx-auto max-w-3xl"
-        >
-          <p
-            class="text-xs font-semibold tracking-[0.2em] text-muted uppercase"
-          >
-            GitHub Wrapped 2026
-          </p>
-          <h2
-            class="wrap-jp mt-4 text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
-            id="annual-activity-title"
-          >
-            年間開発活動
-          </h2>
-          <p
-            class="wrap-jp mt-4 leading-relaxed text-muted"
-          >
-            2026年のGitHubでの開発活動を、GitHub Wrappedにまとめました。
-          </p>
-          <a
-            class="mt-8 block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
-            href="https://git-wrapped.com/2026/entaku0818"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <img
-              alt="entaku0818のGitHub Wrapped 2026 開発活動サマリー"
-              class="h-auto w-full rounded-2xl"
-              decoding="async"
-              height="630"
-              loading="lazy"
-              src="https://git-wrapped.com/api/github/wrapped-card?username=entaku0818&theme=0"
-              width="1200"
-            />
-          </a>
-          <div
-            class="mt-5"
-          >
-            <a
-              class="text-sm text-accent transition-colors hover:text-accent-hover"
-              href="https://git-wrapped.com/2026/entaku0818"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              GitHub Wrapped 2026の詳細を見る ›
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section
       class="bg-white"
       id="about"
     >
@@ -835,7 +858,7 @@ exports[`Home page matches snapshot 1`] = `
               <h2
                 class="wrap-jp mt-4 text-4xl font-semibold tracking-tight text-balance text-ink sm:text-5xl"
               >
-                開発と改善を、一貫して。
+                普段やっていること
               </h2>
             </div>
           </div>
@@ -999,7 +1022,7 @@ exports[`Home page matches snapshot 1`] = `
                     <span
                       class="wrap-jp leading-relaxed text-ink/80"
                     >
-                      個人開発では、利用状況や施策の効果を把握するための計測設計・データ分析にも取り組んでいます。実装して終わりにせず、得られたデータから改善点を考え、次の開発につなげます。
+                      個人でiOSアプリを12本運用していた頃は、毎週のように何かしらリリースしていました。そのたびにRubyの環境でつまずくのが面倒で、結局、App Store Connectを操作するCLIもSwiftで作りました。
                     </span>
                   </li>
                   <li
@@ -1549,7 +1572,7 @@ exports[`Home page matches snapshot 1`] = `
               <p
                 class="wrap-jp mt-5 text-lg leading-relaxed text-muted sm:text-xl"
               >
-                アプリ・Web・バックエンドの開発から、計測設計やデータをもとにした改善まで。開発を中心に、必要に応じて設計のご相談にも対応します。作りたいものや、いま困っていることをお聞かせください。
+                アプリやWeb、バックエンドの実装から、リリース後の計測・分析、改善まで一緒にやります。設計の相談もできます。まずは今困っていることを教えてください。
               </p>
             </div>
           </div>

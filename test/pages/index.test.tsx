@@ -5,6 +5,20 @@ import { featuredApps, profileJa } from '../../content/profile'
 import labels from '../../content/labels'
 
 describe('Home page', () => {
+  it('offers the two Japanese demos without preloading them', () => {
+    const { container } = render(<Home />, {})
+    const videos = container.querySelectorAll(
+      'dialog video[preload="none"][controls][playsinline]',
+    )
+    expect(Array.from(videos, (video) => video.getAttribute('src'))).toEqual([
+      '/apps/simple-recorder-ja.mp4',
+      '/apps/clipkit-ja.mp4',
+    ])
+    expect(
+      container.querySelector('[src*="git-wrapped"], [href*="git-wrapped"]'),
+    ).toBeNull()
+  })
+
   it('matches snapshot', () => {
     const { asFragment } = render(<Home />, {})
     expect(asFragment()).toMatchSnapshot()

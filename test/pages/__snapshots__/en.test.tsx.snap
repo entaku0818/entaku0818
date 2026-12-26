@@ -110,7 +110,7 @@ exports[`Home page in English matches snapshot 1`] = `
             <h1
               class="wrap-jp text-[clamp(2.125rem,9.5vw,2.75rem)] leading-[1.06] font-semibold tracking-tight text-balance text-ink sm:text-6xl mx-auto mt-6 max-w-4xl lg:text-7xl"
             >
-              Build. Measure. Improve.
+              I build apps at work and after hours.
             </h1>
             <p
               class="mt-6 text-lg font-medium tracking-tight text-muted sm:text-2xl"
@@ -120,7 +120,7 @@ exports[`Home page in English matches snapshot 1`] = `
             <p
               class="wrap-jp mx-auto mt-7 max-w-2xl text-base leading-relaxed text-pretty text-ink/70 sm:text-lg"
             >
-              I’m entaku, a product engineer building across frontend and backend. Alongside iOS, Android and web development, I design measurement, analyze data and evaluate product changes to guide the next improvement.
+              I’m entaku. I work on the iOS app at TVer. When I ship a feature in one of my own apps, I’m always curious how many people actually use it. Figuring out what to change next is part of the fun.
             </p>
           </div>
         </div>
@@ -292,6 +292,46 @@ exports[`Home page in English matches snapshot 1`] = `
                     />
                   </div>
                 </div>
+              </div>
+              <div
+                class="mt-6 text-center"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  class="cursor-pointer rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white"
+                  type="button"
+                >
+                  <span
+                    aria-hidden="true"
+                  >
+                    ▶　
+                  </span>
+                  Watch demo (30s, Japanese)
+                </button>
+                <dialog
+                  aria-label="Simple Voice Recorder"
+                  class="m-auto rounded-2xl bg-black text-white backdrop:bg-black/75"
+                >
+                  <form
+                    class="text-right"
+                    method="dialog"
+                  >
+                    <button
+                      class="cursor-pointer px-5 py-3 text-sm"
+                    >
+                      Close ×
+                    </button>
+                  </form>
+                  <video
+                    aria-label="Simple Voice Recorder"
+                    class="aspect-[9/16] w-[min(90vw,44dvh)]"
+                    controls=""
+                    lang="ja"
+                    playsinline=""
+                    preload="none"
+                    src="/apps/simple-recorder-ja.mp4"
+                  />
+                </dialog>
               </div>
             </div>
             <div
@@ -474,6 +514,46 @@ exports[`Home page in English matches snapshot 1`] = `
                     />
                   </div>
                 </div>
+              </div>
+              <div
+                class="mt-6 text-center"
+              >
+                <button
+                  aria-haspopup="dialog"
+                  class="cursor-pointer rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white"
+                  type="button"
+                >
+                  <span
+                    aria-hidden="true"
+                  >
+                    ▶　
+                  </span>
+                  Watch demo (30s, Japanese)
+                </button>
+                <dialog
+                  aria-label="ClipKit — Clipboard Manager"
+                  class="m-auto rounded-2xl bg-black text-white backdrop:bg-black/75"
+                >
+                  <form
+                    class="text-right"
+                    method="dialog"
+                  >
+                    <button
+                      class="cursor-pointer px-5 py-3 text-sm"
+                    >
+                      Close ×
+                    </button>
+                  </form>
+                  <video
+                    aria-label="ClipKit — Clipboard Manager"
+                    class="aspect-[9/16] w-[min(90vw,44dvh)]"
+                    controls=""
+                    lang="ja"
+                    playsinline=""
+                    preload="none"
+                    src="/apps/clipkit-ja.mp4"
+                  />
+                </dialog>
               </div>
             </div>
             <div
@@ -752,63 +832,6 @@ exports[`Home page in English matches snapshot 1`] = `
       </section>
     </div>
     <section
-      aria-labelledby="annual-activity-title"
-      class="bg-surface"
-    >
-      <div
-        class="mx-auto w-full max-w-6xl px-4 sm:px-6 py-16 sm:py-24"
-      >
-        <div
-          class="mx-auto max-w-3xl"
-        >
-          <p
-            class="text-xs font-semibold tracking-[0.2em] text-muted uppercase"
-          >
-            GitHub Wrapped 2026
-          </p>
-          <h2
-            class="wrap-jp mt-4 text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
-            id="annual-activity-title"
-          >
-            A year of building
-          </h2>
-          <p
-            class="wrap-jp mt-4 leading-relaxed text-muted"
-          >
-            A look back at my 2026 development activity on GitHub with GitHub Wrapped.
-          </p>
-          <a
-            class="mt-8 block rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
-            href="https://git-wrapped.com/2026/entaku0818"
-            rel="noopener noreferrer"
-            target="_blank"
-          >
-            <img
-              alt="GitHub Wrapped 2026 development activity summary for entaku0818"
-              class="h-auto w-full rounded-2xl"
-              decoding="async"
-              height="630"
-              loading="lazy"
-              src="https://git-wrapped.com/api/github/wrapped-card?username=entaku0818&theme=0"
-              width="1200"
-            />
-          </a>
-          <div
-            class="mt-5"
-          >
-            <a
-              class="text-sm text-accent transition-colors hover:text-accent-hover"
-              href="https://git-wrapped.com/2026/entaku0818"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Explore GitHub Wrapped 2026 ›
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section
       class="bg-white"
       id="about"
     >
@@ -994,7 +1017,7 @@ exports[`Home page in English matches snapshot 1`] = `
                     <span
                       class="wrap-jp leading-relaxed text-ink/80"
                     >
-                      In my own apps, I also design measurement and analyze usage and product changes. I use the findings to decide what to improve next, keeping data gaps and reporting conditions in view.
+                      When I was maintaining 12 iOS apps, I was shipping something almost every week. I got tired of fixing my Ruby environment, so I wrote my own App Store Connect CLI in Swift.
                     </span>
                   </li>
                   <li

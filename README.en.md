@@ -6,7 +6,7 @@
 - iOS lead at TVer, one of Japan's largest free ad-supported streaming services. I rebuilt the playback stack with The Composable Architecture, work on the ad integration around it, and supported streaming of the Milano Cortina 2026 Winter Olympics.
 - At Voicy I brought the recording app in-house from an outsourced team, reaching 80%+ test coverage on new modules and cutting post-release bug reports by roughly 40%.
 - On my own I ship several apps, including Simple Voice Recorder, Voice Narrator, ClipKit and Festory — along with the Go / Firebase backends and on-device AI behind them.
-- In my own apps, I also design measurement and analyze usage and product changes. I use the findings to decide what to improve next, keeping data gaps and reporting conditions in view.
+- When I was maintaining 12 iOS apps, I was shipping something almost every week. I got tired of fixing my Ruby environment, so I wrote my own App Store Connect CLI in Swift.
 - Five talks at iOSDC Japan (2020–2026). I help organize Swift愛好会 (Swift Lovers) and have volunteered as DroidKaigi staff.
 
 ## Timeline

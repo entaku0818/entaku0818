@@ -1,3 +1,4 @@
+import { useRef } from 'react'
 import Image from 'next/image'
 import DeviceMock from './deviceMock'
 import { Rise } from './reveal'
@@ -27,6 +28,8 @@ export const AppSection = ({
   lang,
   index,
 }: AppSectionProps): JSX.Element => {
+  const dialog = useRef<HTMLDialogElement>(null)
+  const video = useRef<HTMLVideoElement>(null)
   const l = labels[lang]
   const { ref, visible } = useReveal<HTMLDivElement>({ threshold: 0.15 })
   const deviceRight = index % 2 === 1
@@ -63,6 +66,51 @@ export const AppSection = ({
                 </div>
               )}
             </DeviceMock>
+            {app.videoJa && (
+              <div className="mt-6 text-center">
+                <button
+                  type="button"
+                  aria-haspopup="dialog"
+                  className="cursor-pointer rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white"
+                  onClick={() => {
+                    dialog.current?.showModal()
+                    video.current?.play()?.catch(() => {
+                      /* Native controls remain available. */
+                    })
+                  }}
+                >
+                  <span aria-hidden="true">▶　</span>
+                  {lang === 'ja'
+                    ? '紹介動画を見る（30秒）'
+                    : 'Watch demo (30s, Japanese)'}
+                </button>
+                <dialog
+                  ref={dialog}
+                  aria-label={app.name}
+                  className="m-auto rounded-2xl bg-black text-white backdrop:bg-black/75"
+                  onClose={() => {
+                    video.current?.pause()
+                    if (video.current) video.current.currentTime = 0
+                  }}
+                >
+                  <form method="dialog" className="text-right">
+                    <button className="cursor-pointer px-5 py-3 text-sm">
+                      {lang === 'ja' ? '閉じる' : 'Close'} ×
+                    </button>
+                  </form>
+                  <video
+                    ref={video}
+                    controls
+                    playsInline
+                    preload="none"
+                    src={app.videoJa}
+                    aria-label={app.name}
+                    lang="ja"
+                    className="aspect-[9/16] w-[min(90vw,44dvh)]"
+                  />
+                </dialog>
+              </div>
+            )}
           </Rise>
 
           <Rise

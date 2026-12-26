@@ -68,12 +68,6 @@ export type Labels = {
     /** スクリーンショットが無いアプリの端末モックに入れる文言 */
     placeholder: string
   }
-  annualActivity: {
-    title: string
-    lead: string
-    alt: string
-    link: string
-  }
   about: {
     eyebrow: string
     title: string
@@ -149,9 +143,9 @@ export const labels: Record<Lang, Labels> = {
       articles: 'Articles',
     },
     hero: {
-      headline: 'つくる。測る。改善する。',
+      headline: '仕事でも、趣味でも、アプリを作ってます。',
       stack: 'Mobile ・ Web ・ Backend ・ Analytics',
-      lead: 'フロントエンドからバックエンドまで、プロダクトを一貫して開発するエンジニアのentakuです。iOS・Android・Webの実装に加え、計測設計・データ分析・効果測定にも取り組み、開発と改善の両面からサービスを支えます。',
+      lead: 'entakuです。TVerでiOSアプリを作っています。個人開発でつい見てしまうのが、リリースした機能をどれくらいの人が使ってくれたか。数字を見て、次はどこを直そうかと考えている時間も好きです。',
       primaryCta: '開発のご相談',
       secondaryCta: '個人開発を見る',
       stats: () => [
@@ -171,20 +165,14 @@ export const labels: Record<Lang, Labels> = {
     apps: {
       eyebrow: 'Personal Apps',
       title: '個人開発',
-      lead: '仕事とは別に、自分で企画して App Store / Google Play に出しているアプリです。',
+      lead: '録音したり、さっきコピーしたURLを探したり。普段のちょっとした手間を減らしたくて作ったアプリです。',
       unreleased: '未配信',
       highlights: '見どころ',
       placeholder: 'ストア未配信',
     },
-    annualActivity: {
-      title: '年間開発活動',
-      lead: '2026年のGitHubでの開発活動を、GitHub Wrappedにまとめました。',
-      alt: 'entaku0818のGitHub Wrapped 2026 開発活動サマリー',
-      link: 'GitHub Wrapped 2026の詳細を見る',
-    },
     about: {
       eyebrow: 'About',
-      title: '開発と改善を、一貫して。',
+      title: '普段やっていること',
     },
     more: {
       eyebrow: 'More',
@@ -194,7 +182,7 @@ export const labels: Record<Lang, Labels> = {
     contact: {
       eyebrow: 'Contact',
       title: '開発のご相談',
-      lead: 'アプリ・Web・バックエンドの開発から、計測設計やデータをもとにした改善まで。開発を中心に、必要に応じて設計のご相談にも対応します。作りたいものや、いま困っていることをお聞かせください。',
+      lead: 'アプリやWeb、バックエンドの実装から、リリース後の計測・分析、改善まで一緒にやります。設計の相談もできます。まずは今困っていることを教えてください。',
       name: 'お名前',
       namePlaceholder: '山田 太郎',
       email: '連絡先メールアドレス',
@@ -262,9 +250,9 @@ export const labels: Record<Lang, Labels> = {
       articles: 'Articles',
     },
     hero: {
-      headline: 'Build. Measure. Improve.',
+      headline: 'I build apps at work and after hours.',
       stack: 'Mobile · Web · Backend · Analytics',
-      lead: 'I’m entaku, a product engineer building across frontend and backend. Alongside iOS, Android and web development, I design measurement, analyze data and evaluate product changes to guide the next improvement.',
+      lead: 'I’m entaku. I work on the iOS app at TVer. When I ship a feature in one of my own apps, I’m always curious how many people actually use it. Figuring out what to change next is part of the fun.',
       primaryCta: 'Start a project',
       secondaryCta: 'See the apps',
       stats: () => [
@@ -288,12 +276,6 @@ export const labels: Record<Lang, Labels> = {
       unreleased: 'Not published',
       highlights: 'Highlights',
       placeholder: 'Not on the store',
-    },
-    annualActivity: {
-      title: 'A year of building',
-      lead: 'A look back at my 2026 development activity on GitHub with GitHub Wrapped.',
-      alt: 'GitHub Wrapped 2026 development activity summary for entaku0818',
-      link: 'Explore GitHub Wrapped 2026',
     },
     about: {
       eyebrow: 'About',

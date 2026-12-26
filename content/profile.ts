@@ -106,6 +106,7 @@ export type PersonalApp = {
    * App Store のスクショから画面部分だけを切り出したもの。featured のアプリだけ持つ。
    */
   screenshot?: string
+  videoJa?: string
   /** 順位・評価・技術的な見どころなど、実績として並べる短い文 */
   metrics?: string[]
   tech: string[]
