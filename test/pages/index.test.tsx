@@ -1,5 +1,5 @@
 import React from 'react'
-import { render, within } from '../testUtils'
+import { fireEvent, render, within } from '../testUtils'
 import { Home } from '../../pages/index'
 import { featuredApps, profileJa } from '../../content/profile'
 import labels from '../../content/labels'
@@ -160,10 +160,16 @@ describe('Home page', () => {
     expect(getByText(labels.ja.more.title)).toBeTruthy()
   })
 
-  it('renders the contact form', () => {
-    const { getByLabelText, getByRole } = render(<Home />, {})
-    expect(getByLabelText(new RegExp(labels.ja.contact.name))).toBeTruthy()
-    expect(getByLabelText(new RegExp(labels.ja.contact.message))).toBeTruthy()
+  it('renders the contact form', async () => {
+    const { findByLabelText, findByRole, getByRole } = render(<Home />, {})
+    fireEvent.click(getByRole('button', { name: 'とりあえず飲みに行きたい' }))
+    fireEvent.click(await findByRole('button', { name: '当日のノリで' }))
+    expect(
+      await findByLabelText(new RegExp(labels.ja.contact.name)),
+    ).toBeTruthy()
+    expect(
+      await findByLabelText(new RegExp(labels.ja.contact.email)),
+    ).toBeTruthy()
     expect(
       getByRole('button', { name: new RegExp(labels.ja.contact.submit) }),
     ).toBeTruthy()

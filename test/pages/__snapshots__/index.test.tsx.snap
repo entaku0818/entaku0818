@@ -1567,12 +1567,12 @@ exports[`Home page matches snapshot 1`] = `
               <h2
                 class="wrap-jp mt-4 text-4xl font-semibold tracking-tight text-balance text-ink sm:text-5xl"
               >
-                開発のご相談
+                entakuと話してみる
               </h2>
               <p
                 class="wrap-jp mt-5 text-lg leading-relaxed text-muted sm:text-xl"
               >
-                アプリやWeb、バックエンドの実装から、リリース後の計測・分析、改善まで一緒にやります。設計の相談もできます。まずは今困っていることを教えてください。
+                ここは自動応答です。選ぶだけでは送信されません。送信後はentaku本人がお返事します。
               </p>
             </div>
           </div>
@@ -1585,154 +1585,121 @@ exports[`Home page matches snapshot 1`] = `
             <div
               class="mx-auto mt-14 max-w-3xl"
             >
-              <form
-                class="rounded-3xl border border-hairline bg-white p-6 sm:p-10"
-                novalidate=""
+              <div
+                class="mb-6 flex flex-col gap-3 rounded-3xl border border-hairline bg-white p-4 sm:p-8"
               >
-                <div
-                  class="grid grid-cols-1 gap-6 md:grid-cols-2"
+                <span
+                  class="text-sm font-medium text-muted"
                 >
-                  <div>
-                    <label
-                      class="mb-2 flex items-center gap-2 text-sm font-medium text-ink"
-                      for="contact-name"
-                    >
-                      お名前
-                      <span
-                        class="rounded bg-surface px-1.5 py-0.5 text-[10px] text-muted"
-                      >
-                        必須
-                      </span>
-                    </label>
-                    <input
-                      aria-invalid="false"
-                      autocomplete="name"
-                      class="w-full rounded-xl border bg-white px-4 py-3 text-base text-ink placeholder:text-muted/70 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-accent/30 border-hairline focus:border-accent"
-                      id="contact-name"
-                      maxlength="100"
-                      name="name"
-                      placeholder="山田 太郎"
-                      type="text"
-                      value=""
-                    />
-                  </div>
-                  <div>
-                    <label
-                      class="mb-2 flex items-center gap-2 text-sm font-medium text-ink"
-                      for="contact-email"
-                    >
-                      連絡先メールアドレス
-                      <span
-                        class="rounded bg-surface px-1.5 py-0.5 text-[10px] text-muted"
-                      >
-                        必須
-                      </span>
-                    </label>
-                    <input
-                      aria-invalid="false"
-                      autocomplete="email"
-                      class="w-full rounded-xl border bg-white px-4 py-3 text-base text-ink placeholder:text-muted/70 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-accent/30 border-hairline focus:border-accent"
-                      id="contact-email"
-                      maxlength="254"
-                      name="email"
-                      placeholder="you@example.com"
-                      type="email"
-                      value=""
-                    />
-                  </div>
-                </div>
+                  entaku（自動応答）
+                </span>
                 <div
-                  class="mt-6"
-                >
-                  <div>
-                    <label
-                      class="mb-2 flex items-center gap-2 text-sm font-medium text-ink"
-                      for="contact-budget"
-                    >
-                      ご予算感
-                      <span
-                        class="rounded bg-surface px-1.5 py-0.5 text-[10px] text-muted"
-                      >
-                        任意
-                      </span>
-                    </label>
-                    <input
-                      aria-invalid="false"
-                      class="w-full rounded-xl border bg-white px-4 py-3 text-base text-ink placeholder:text-muted/70 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-accent/30 border-hairline focus:border-accent"
-                      id="contact-budget"
-                      maxlength="200"
-                      name="budget"
-                      placeholder="未定 / 〜50万円 / 50〜150万円 など"
-                      type="text"
-                      value=""
-                    />
-                  </div>
-                </div>
-                <div
-                  class="mt-6"
-                >
-                  <div>
-                    <label
-                      class="mb-2 flex items-center gap-2 text-sm font-medium text-ink"
-                      for="contact-message"
-                    >
-                      ご相談内容
-                      <span
-                        class="rounded bg-surface px-1.5 py-0.5 text-[10px] text-muted"
-                      >
-                        必須
-                      </span>
-                    </label>
-                    <textarea
-                      aria-invalid="false"
-                      class="w-full rounded-xl border bg-white px-4 py-3 text-base text-ink placeholder:text-muted/70 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-accent/30 border-hairline focus:border-accent"
-                      id="contact-message"
-                      maxlength="5000"
-                      name="message"
-                      placeholder="つくりたいもの、現在の状況、希望スケジュールなどをお書きください。"
-                      rows="6"
-                    />
-                  </div>
-                </div>
-                <div
-                  aria-hidden="true"
-                  class="absolute left-[-9999px] h-0 w-0 overflow-hidden"
-                >
-                  <label
-                    for="contact-website"
-                  >
-                    この欄は入力しないでください
-                  </label>
-                  <input
-                    autocomplete="off"
-                    id="contact-website"
-                    name="website"
-                    tabindex="-1"
-                    type="text"
-                    value=""
-                  />
-                </div>
-                <div
-                  class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between"
+                  class="flex scroll-mt-24 flex-col gap-3"
+                  tabindex="-1"
                 >
                   <p
-                    class="text-xs text-muted"
+                    class="max-w-[90%] self-start rounded-2xl rounded-tl-sm bg-surface px-4 py-3 text-ink"
                   >
-                    いただいた内容は、ご相談への返信にのみ利用します。
+                    こんにちは！今日はどんなご用件ですか？
                   </p>
-                  <button
-                    class="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-8 py-3 text-base font-medium text-white transition-colors hover:bg-accent-hover focus:ring-2 focus:ring-accent/40 focus:ring-offset-2 focus:outline-none disabled:cursor-not-allowed disabled:opacity-50"
-                    type="submit"
+                  <div
+                    aria-label="ご用件"
+                    class="grid gap-2"
+                    role="group"
                   >
-                    送信する
-                  </button>
+                    <span
+                      class="text-sm font-medium text-muted"
+                    >
+                      ボタンをひとつ選んでください
+                    </span>
+                    <button
+                      class="flex min-h-12 items-center gap-2 rounded-xl border border-accent px-4 py-3 text-left font-medium text-accent hover:bg-surface focus-visible:outline-2 focus-visible:outline-accent"
+                      type="button"
+                    >
+                      <span
+                        aria-hidden="true"
+                      >
+                        📱
+                      </span>
+                      アプリを作りたい
+                      <span
+                        aria-hidden="true"
+                        class="ml-auto"
+                      >
+                        →
+                      </span>
+                    </button>
+                    <button
+                      class="flex min-h-12 items-center gap-2 rounded-xl border border-accent px-4 py-3 text-left font-medium text-accent hover:bg-surface focus-visible:outline-2 focus-visible:outline-accent"
+                      type="button"
+                    >
+                      <span
+                        aria-hidden="true"
+                      >
+                        🛠️
+                      </span>
+                      既存のサービスを改善したい
+                      <span
+                        aria-hidden="true"
+                        class="ml-auto"
+                      >
+                        →
+                      </span>
+                    </button>
+                    <button
+                      class="flex min-h-12 items-center gap-2 rounded-xl border border-accent px-4 py-3 text-left font-medium text-accent hover:bg-surface focus-visible:outline-2 focus-visible:outline-accent"
+                      type="button"
+                    >
+                      <span
+                        aria-hidden="true"
+                      >
+                        🤔
+                      </span>
+                      アイデアの壁打ちがしたい
+                      <span
+                        aria-hidden="true"
+                        class="ml-auto"
+                      >
+                        →
+                      </span>
+                    </button>
+                    <button
+                      class="flex min-h-12 items-center gap-2 rounded-xl border border-accent px-4 py-3 text-left font-medium text-accent hover:bg-surface focus-visible:outline-2 focus-visible:outline-accent"
+                      type="button"
+                    >
+                      <span
+                        aria-hidden="true"
+                      >
+                        🍺
+                      </span>
+                      とりあえず飲みに行きたい
+                      <span
+                        aria-hidden="true"
+                        class="ml-auto"
+                      >
+                        →
+                      </span>
+                    </button>
+                    <button
+                      class="flex min-h-12 items-center gap-2 rounded-xl border border-accent px-4 py-3 text-left font-medium text-accent hover:bg-surface focus-visible:outline-2 focus-visible:outline-accent"
+                      type="button"
+                    >
+                      <span
+                        aria-hidden="true"
+                      >
+                        👀
+                      </span>
+                      ちょっと覗きにきただけ
+                      <span
+                        aria-hidden="true"
+                        class="ml-auto"
+                      >
+                        →
+                      </span>
+                    </button>
+                  </div>
                 </div>
-                <p
-                  aria-live="assertive"
-                  class="mt-4 min-h-5 text-sm text-red-600"
-                  role="alert"
-                />
-              </form>
+              </div>
             </div>
           </div>
         </div>

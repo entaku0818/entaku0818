@@ -181,8 +181,8 @@ export const labels: Record<Lang, Labels> = {
     },
     contact: {
       eyebrow: 'Contact',
-      title: '開発のご相談',
-      lead: 'アプリやWeb、バックエンドの実装から、リリース後の計測・分析、改善まで一緒にやります。設計の相談もできます。まずは今困っていることを教えてください。',
+      title: 'entakuと話してみる',
+      lead: 'ここは自動応答です。選ぶだけでは送信されません。送信後はentaku本人がお返事します。',
       name: 'お名前',
       namePlaceholder: '山田 太郎',
       email: '連絡先メールアドレス',

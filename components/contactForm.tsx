@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import type { ChangeEvent, FormEvent, JSX } from 'react'
+import { ContactChat, conversation, type Answer } from './contactChat'
 import labels from '../content/labels'
 import type { Lang } from '../content/profile'
 import { HONEYPOT_FIELD, LIMITS, validateContact } from '../lib/contact'
@@ -30,6 +31,15 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
   const [failure, setFailure] = useState<FailureCode | null>(null)
   const [errors, setErrors] = useState<FieldError[]>([])
 
+  const [answers, setAnswers] = useState<Answer[]>([])
+  const chat = lang === 'ja' ? conversation(answers) : null
+  const move = (next: Answer[]) => {
+    setAnswers(next)
+    setErrors([])
+    setFailure(null)
+    setStatus('idle')
+  }
+
   const errorFor = (field: ContactField) =>
     errors.find((error) => error.field === field)
 
@@ -41,10 +51,13 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
 
   const onSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
-    if (status === 'submitting') return
+    if (status === 'submitting' || (chat && !chat.complete)) return
+    const payload = chat
+      ? { ...values, message: chat.message, budget: chat.budget }
+      : values
 
     // サーバーと同じ関数で先に検証して、無駄な往復を減らす
-    const found = validateContact(values)
+    const found = validateContact(payload)
     setErrors(found)
     if (found.length > 0) {
       setStatus('error')
@@ -59,12 +72,13 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...values, lang }),
+        body: JSON.stringify({ ...payload, lang }),
       })
       const body = await response.json().catch(() => ({}))
 
       if (response.ok && body?.ok) {
         setValues(emptyValues)
+        setAnswers([])
         setStatus('success')
         return
       }
@@ -114,7 +128,7 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
 
   const submitting = status === 'submitting'
 
-  return (
+  const form = (
     <form
       onSubmit={onSubmit}
       noValidate
@@ -135,6 +149,7 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
               autoComplete="name"
               maxLength={LIMITS.name}
               value={values.name}
+              readOnly={lang === 'ja' && submitting}
               onChange={onChange('name')}
               placeholder={l.namePlaceholder}
               aria-invalid={invalid}
@@ -158,6 +173,7 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
               autoComplete="email"
               maxLength={LIMITS.email}
               value={values.email}
+              readOnly={lang === 'ja' && submitting}
               onChange={onChange('email')}
               placeholder={l.emailPlaceholder}
               aria-invalid={invalid}
@@ -167,55 +183,62 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
           )}
         </Field>
       </div>
-
-      <div className="mt-6">
-        <Field
-          id="contact-budget"
-          label={l.budget}
-          badge={l.optional}
-          error={errorFor('budget') && l.fieldError(errorFor('budget').code)}
-        >
-          {(describedBy, invalid) => (
-            <input
+      {!chat && (
+        <>
+          <div className="mt-6">
+            <Field
               id="contact-budget"
-              name="budget"
-              type="text"
-              maxLength={LIMITS.budget}
-              value={values.budget}
-              onChange={onChange('budget')}
-              placeholder={l.budgetPlaceholder}
-              aria-invalid={invalid}
-              aria-describedby={describedBy}
-              className={fieldClass(invalid)}
-            />
-          )}
-        </Field>
-      </div>
+              label={l.budget}
+              badge={l.optional}
+              error={
+                errorFor('budget') && l.fieldError(errorFor('budget').code)
+              }
+            >
+              {(describedBy, invalid) => (
+                <input
+                  id="contact-budget"
+                  name="budget"
+                  type="text"
+                  maxLength={LIMITS.budget}
+                  value={values.budget}
 
-      <div className="mt-6">
-        <Field
-          id="contact-message"
-          label={l.message}
-          badge={l.required}
-          error={errorFor('message') && l.fieldError(errorFor('message').code)}
-        >
-          {(describedBy, invalid) => (
-            <textarea
+                  onChange={onChange('budget')}
+                  placeholder={l.budgetPlaceholder}
+                  aria-invalid={invalid}
+                  aria-describedby={describedBy}
+                  className={fieldClass(invalid)}
+                />
+              )}
+            </Field>
+          </div>
+          <div className="mt-6">
+            <Field
               id="contact-message"
-              name="message"
-              rows={6}
-              maxLength={LIMITS.message}
-              value={values.message}
-              onChange={onChange('message')}
-              placeholder={l.messagePlaceholder}
-              aria-invalid={invalid}
-              aria-describedby={describedBy}
-              className={fieldClass(invalid)}
-            />
-          )}
-        </Field>
-      </div>
+              label={l.message}
+              badge={l.required}
+              error={
+                errorFor('message') && l.fieldError(errorFor('message').code)
+              }
+            >
+              {(describedBy, invalid) => (
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows={6}
+                  maxLength={LIMITS.message}
+                  value={values.message}
 
+                  onChange={onChange('message')}
+                  placeholder={l.messagePlaceholder}
+                  aria-invalid={invalid}
+                  aria-describedby={describedBy}
+                  className={fieldClass(invalid)}
+                />
+              )}
+            </Field>
+          </div>
+        </>
+      )}
       {/* honeypot: 人間には見えない。埋まっていればボットとして黙って捨てる */}
       <div
         className="absolute left-[-9999px] h-0 w-0 overflow-hidden"
@@ -232,7 +255,6 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
           onChange={onChange(HONEYPOT_FIELD)}
         />
       </div>
-
       <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-xs text-muted">{l.privacy}</p>
         <button
@@ -249,7 +271,6 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
           {submitting ? l.submitting : l.submit}
         </button>
       </div>
-
       <p
         role="alert"
         aria-live="assertive"
@@ -258,6 +279,18 @@ export const ContactForm = ({ lang }: { lang: Lang }): JSX.Element => {
         {status === 'error' && failure ? failureMessage[failure] : ''}
       </p>
     </form>
+  )
+  return chat ? (
+    <ContactChat
+      answers={answers}
+      chat={chat}
+      move={move}
+      disabled={submitting}
+    >
+      {chat.complete && form}
+    </ContactChat>
+  ) : (
+    form
   )
 }
 
