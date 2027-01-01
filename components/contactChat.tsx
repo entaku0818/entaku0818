@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 
 const topics = {
@@ -185,9 +186,10 @@ export function ContactChat({
   return (
     <>
       <div className="mb-6 flex flex-col gap-3 rounded-3xl border border-hairline bg-white p-4 sm:p-8">
-        <span className="text-sm font-medium text-muted">
-          entaku（自動応答）
-        </span>
+        <div className="flex items-center gap-2 font-medium text-ink">
+          <Image src="/entaku.png" alt="" width={44} height={44} unoptimized />
+          entaku
+        </div>
         {answers.map(({ question, choice }, i) => (
           <div key={question} className="flex flex-col gap-3">
             <p className={left}>

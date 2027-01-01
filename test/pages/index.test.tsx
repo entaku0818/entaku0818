@@ -26,7 +26,12 @@ describe('Home page', () => {
 
   it('renders the profile name', () => {
     const { getByText } = render(<Home />, {})
-    expect(getByText('entaku')).toBeTruthy()
+    expect(getByText('entaku', { selector: 'p' })).toBeTruthy()
+    expect(
+      getByText('entaku', { selector: '#contact div' })
+        .querySelector('img')
+        ?.getAttribute('src'),
+    ).toBe('/entaku.png')
   })
 
   it('leads with the headline and the stack', () => {

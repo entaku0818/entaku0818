@@ -1588,11 +1588,21 @@ exports[`Home page matches snapshot 1`] = `
               <div
                 class="mb-6 flex flex-col gap-3 rounded-3xl border border-hairline bg-white p-4 sm:p-8"
               >
-                <span
-                  class="text-sm font-medium text-muted"
+                <div
+                  class="flex items-center gap-2 font-medium text-ink"
                 >
-                  entaku（自動応答）
-                </span>
+                  <img
+                    alt=""
+                    data-nimg="1"
+                    decoding="async"
+                    height="44"
+                    loading="lazy"
+                    src="/entaku.png"
+                    style="color: transparent;"
+                    width="44"
+                  />
+                  entaku
+                </div>
                 <div
                   class="flex scroll-mt-24 flex-col gap-3"
                   tabindex="-1"
